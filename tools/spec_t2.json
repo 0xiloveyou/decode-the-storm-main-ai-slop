@@ -1,0 +1,12 @@
+[
+  {"name": "t2_base", "base": "my_bots/bot_aegis.py", "overrides": {"BATCH_GAIN": 0.90}},
+  {"name": "t2_hy104", "base": "my_bots/bot_aegis.py", "overrides": {"BATCH_GAIN": 0.90, "HYSTERESIS": 1.04}},
+  {"name": "t2_hy108", "base": "my_bots/bot_aegis.py", "overrides": {"BATCH_GAIN": 0.90, "HYSTERESIS": 1.08}},
+  {"name": "t2_hy116", "base": "my_bots/bot_aegis.py", "overrides": {"BATCH_GAIN": 0.90, "HYSTERESIS": 1.16}},
+  {"name": "t2_bm114", "base": "my_bots/bot_aegis.py", "overrides": {"BATCH_GAIN": 0.90, "BATT_MULT": 1.14}},
+  {"name": "t2_bm114_hy104", "base": "my_bots/bot_aegis.py", "overrides": {"BATCH_GAIN": 0.90, "BATT_MULT": 1.14, "HYSTERESIS": 1.04}},
+  {"name": "t2_bg086", "base": "my_bots/bot_aegis.py", "overrides": {"BATCH_GAIN": 0.86}},
+  {"name": "t2_bg094", "base": "my_bots/bot_aegis.py", "overrides": {"BATCH_GAIN": 0.94}},
+  {"name": "t2_bg086_hy104", "base": "my_bots/bot_aegis.py", "overrides": {"BATCH_GAIN": 0.86, "HYSTERESIS": 1.04}},
+  {"name": "t2_ba35", "base": "my_bots/bot_aegis.py", "overrides": {"BATCH_GAIN": 0.90, "BATT_ADD": 3.5}}
+]

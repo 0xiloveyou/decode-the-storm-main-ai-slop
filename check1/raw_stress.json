@@ -1,0 +1,4841 @@
+{
+  "bots": [
+    {
+      "bot": "improved5.py",
+      "bot_path": "custom_bot/improved5.py",
+      "file": "improved5",
+      "security_ok": true,
+      "security_errors": [],
+      "results": {
+        "check2_budget_cut": {
+          "set": "stress",
+          "scenario_id": "check2_budget_cut",
+          "scenario_name": "Check2 Budget Cut",
+          "score": 597.14,
+          "components": {
+            "delivery_value": 244.56,
+            "ontime_sla": 127.54,
+            "energy_efficiency": 90.69,
+            "fleet_safety": 125.0,
+            "early_bonus": 9.35
+          },
+          "stats": {
+            "delivered_orders": 78,
+            "total_orders": 145,
+            "ontime_orders": 69,
+            "late_orders": 9,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 0,
+            "recon_total": 0,
+            "useful_work": 104084.62,
+            "total_battery_used": 3024.04,
+            "efficiency_raw": 34.42,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 3,
+            "RUNNER": 3,
+            "HEAVY": 1,
+            "total_cost": 720,
+            "budget": 750,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 296.88,
+          "avg_tick_ms": 1.23,
+          "max_tick_ms": 2.947,
+          "errors_sample": [],
+          "wall_s": 0.33
+        },
+        "check2_extra_nfz": {
+          "set": "stress",
+          "scenario_id": "check2_extra_nfz",
+          "scenario_name": "Check2 Extra NFZ",
+          "score": 556.72,
+          "components": {
+            "delivery_value": 218.29,
+            "ontime_sla": 107.33,
+            "energy_efficiency": 96.88,
+            "fleet_safety": 125.0,
+            "early_bonus": 9.22
+          },
+          "stats": {
+            "delivered_orders": 74,
+            "total_orders": 145,
+            "ontime_orders": 61,
+            "late_orders": 13,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 164428.45,
+            "total_battery_used": 4143.82,
+            "efficiency_raw": 39.68,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 4,
+            "RUNNER": 4,
+            "HEAVY": 2,
+            "total_cost": 1060,
+            "budget": 1100,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 890.62,
+          "avg_tick_ms": 3.615,
+          "max_tick_ms": 15.937,
+          "errors_sample": [],
+          "wall_s": 0.92
+        },
+        "check2_extra_storm": {
+          "set": "stress",
+          "scenario_id": "check2_extra_storm",
+          "scenario_name": "Check2 Extra Storm",
+          "score": 634.24,
+          "components": {
+            "delivery_value": 266.65,
+            "ontime_sla": 135.73,
+            "energy_efficiency": 92.18,
+            "fleet_safety": 125.0,
+            "early_bonus": 14.68
+          },
+          "stats": {
+            "delivered_orders": 106,
+            "total_orders": 160,
+            "ontime_orders": 88,
+            "late_orders": 18,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 130515.54,
+            "total_battery_used": 3664.12,
+            "efficiency_raw": 35.62,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 4,
+            "HEAVY": 1,
+            "total_cost": 990,
+            "budget": 1000,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 671.88,
+          "avg_tick_ms": 2.636,
+          "max_tick_ms": 11.219,
+          "errors_sample": [],
+          "wall_s": 0.68
+        },
+        "check2_heavier_orders": {
+          "set": "stress",
+          "scenario_id": "check2_heavier_orders",
+          "scenario_name": "Check2 Heavier Orders",
+          "score": 620.61,
+          "components": {
+            "delivery_value": 257.58,
+            "ontime_sla": 128.96,
+            "energy_efficiency": 94.82,
+            "fleet_safety": 125.0,
+            "early_bonus": 14.25
+          },
+          "stats": {
+            "delivered_orders": 102,
+            "total_orders": 160,
+            "ontime_orders": 84,
+            "late_orders": 18,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 134802.88,
+            "total_battery_used": 3561.78,
+            "efficiency_raw": 37.85,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 4,
+            "HEAVY": 1,
+            "total_cost": 990,
+            "budget": 1000,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 515.62,
+          "avg_tick_ms": 2.103,
+          "max_tick_ms": 11.217,
+          "errors_sample": [],
+          "wall_s": 0.55
+        },
+        "check2_one_pad": {
+          "set": "stress",
+          "scenario_id": "check2_one_pad",
+          "scenario_name": "Check2 One Pad Per Hub",
+          "score": 603.49,
+          "components": {
+            "delivery_value": 247.16,
+            "ontime_sla": 125.91,
+            "energy_efficiency": 91.78,
+            "fleet_safety": 125.0,
+            "early_bonus": 13.64
+          },
+          "stats": {
+            "delivered_orders": 99,
+            "total_orders": 155,
+            "ontime_orders": 85,
+            "late_orders": 14,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 134302.98,
+            "total_battery_used": 3805.68,
+            "efficiency_raw": 35.29,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 4,
+            "RUNNER": 5,
+            "HEAVY": 1,
+            "total_cost": 1020,
+            "budget": 1050,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 625.0,
+          "avg_tick_ms": 2.805,
+          "max_tick_ms": 8.513,
+          "errors_sample": [],
+          "wall_s": 0.72
+        }
+      },
+      "errors": {},
+      "aggregate_stress": {
+        "final_score": 588.72,
+        "avg_score": 602.44,
+        "min_score": 556.72,
+        "n": 5,
+        "total_score": 3012.2,
+        "total_crashes": 0,
+        "total_nfz": 0,
+        "total_invalid": 0
+      }
+    },
+    {
+      "bot": "improved4.py",
+      "bot_path": "custom_bot/improved4.py",
+      "file": "improved4",
+      "security_ok": true,
+      "security_errors": [],
+      "results": {
+        "check2_budget_cut": {
+          "set": "stress",
+          "scenario_id": "check2_budget_cut",
+          "scenario_name": "Check2 Budget Cut",
+          "score": 597.14,
+          "components": {
+            "delivery_value": 244.56,
+            "ontime_sla": 127.54,
+            "energy_efficiency": 90.69,
+            "fleet_safety": 125.0,
+            "early_bonus": 9.35
+          },
+          "stats": {
+            "delivered_orders": 78,
+            "total_orders": 145,
+            "ontime_orders": 69,
+            "late_orders": 9,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 0,
+            "recon_total": 0,
+            "useful_work": 104084.62,
+            "total_battery_used": 3024.04,
+            "efficiency_raw": 34.42,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 3,
+            "RUNNER": 3,
+            "HEAVY": 1,
+            "total_cost": 720,
+            "budget": 750,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 250.0,
+          "avg_tick_ms": 0.954,
+          "max_tick_ms": 2.897,
+          "errors_sample": [],
+          "wall_s": 0.27
+        },
+        "check2_extra_nfz": {
+          "set": "stress",
+          "scenario_id": "check2_extra_nfz",
+          "scenario_name": "Check2 Extra NFZ",
+          "score": 568.08,
+          "components": {
+            "delivery_value": 225.11,
+            "ontime_sla": 112.58,
+            "energy_efficiency": 95.87,
+            "fleet_safety": 125.0,
+            "early_bonus": 9.52
+          },
+          "stats": {
+            "delivered_orders": 72,
+            "total_orders": 145,
+            "ontime_orders": 61,
+            "late_orders": 11,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 160327.88,
+            "total_battery_used": 4135.32,
+            "efficiency_raw": 38.77,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 4,
+            "RUNNER": 4,
+            "HEAVY": 2,
+            "total_cost": 1060,
+            "budget": 1100,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 562.5,
+          "avg_tick_ms": 2.303,
+          "max_tick_ms": 5.077,
+          "errors_sample": [],
+          "wall_s": 0.6
+        },
+        "check2_extra_storm": {
+          "set": "stress",
+          "scenario_id": "check2_extra_storm",
+          "scenario_name": "Check2 Extra Storm",
+          "score": 650.25,
+          "components": {
+            "delivery_value": 274.34,
+            "ontime_sla": 142.33,
+            "energy_efficiency": 93.33,
+            "fleet_safety": 125.0,
+            "early_bonus": 15.25
+          },
+          "stats": {
+            "delivered_orders": 106,
+            "total_orders": 160,
+            "ontime_orders": 92,
+            "late_orders": 14,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 134621.58,
+            "total_battery_used": 3681.21,
+            "efficiency_raw": 36.57,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 4,
+            "HEAVY": 1,
+            "total_cost": 990,
+            "budget": 1000,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 421.88,
+          "avg_tick_ms": 1.757,
+          "max_tick_ms": 5.652,
+          "errors_sample": [],
+          "wall_s": 0.47
+        },
+        "check2_heavier_orders": {
+          "set": "stress",
+          "scenario_id": "check2_heavier_orders",
+          "scenario_name": "Check2 Heavier Orders",
+          "score": 614.83,
+          "components": {
+            "delivery_value": 254.56,
+            "ontime_sla": 126.69,
+            "energy_efficiency": 94.75,
+            "fleet_safety": 125.0,
+            "early_bonus": 13.83
+          },
+          "stats": {
+            "delivered_orders": 102,
+            "total_orders": 160,
+            "ontime_orders": 84,
+            "late_orders": 18,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 134448.87,
+            "total_battery_used": 3558.74,
+            "efficiency_raw": 37.78,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 4,
+            "HEAVY": 1,
+            "total_cost": 990,
+            "budget": 1000,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 312.5,
+          "avg_tick_ms": 1.254,
+          "max_tick_ms": 3.473,
+          "errors_sample": [],
+          "wall_s": 0.34
+        },
+        "check2_one_pad": {
+          "set": "stress",
+          "scenario_id": "check2_one_pad",
+          "scenario_name": "Check2 One Pad Per Hub",
+          "score": 603.49,
+          "components": {
+            "delivery_value": 247.16,
+            "ontime_sla": 125.91,
+            "energy_efficiency": 91.78,
+            "fleet_safety": 125.0,
+            "early_bonus": 13.64
+          },
+          "stats": {
+            "delivered_orders": 99,
+            "total_orders": 155,
+            "ontime_orders": 85,
+            "late_orders": 14,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 134302.98,
+            "total_battery_used": 3805.68,
+            "efficiency_raw": 35.29,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 4,
+            "RUNNER": 5,
+            "HEAVY": 1,
+            "total_cost": 1020,
+            "budget": 1050,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 484.38,
+          "avg_tick_ms": 1.993,
+          "max_tick_ms": 3.982,
+          "errors_sample": [],
+          "wall_s": 0.53
+        }
+      },
+      "errors": {},
+      "aggregate_stress": {
+        "final_score": 595.15,
+        "avg_score": 606.76,
+        "min_score": 568.08,
+        "n": 5,
+        "total_score": 3033.79,
+        "total_crashes": 0,
+        "total_nfz": 0,
+        "total_invalid": 0
+      }
+    },
+    {
+      "bot": "bot_v3.py",
+      "bot_path": "custom_bot/bot_v3.py",
+      "file": "bot_v3",
+      "security_ok": true,
+      "security_errors": [],
+      "results": {
+        "check2_budget_cut": {
+          "set": "stress",
+          "scenario_id": "check2_budget_cut",
+          "scenario_name": "Check2 Budget Cut",
+          "score": 619.36,
+          "components": {
+            "delivery_value": 254.12,
+            "ontime_sla": 136.47,
+            "energy_efficiency": 90.91,
+            "fleet_safety": 125.0,
+            "early_bonus": 12.86
+          },
+          "stats": {
+            "delivered_orders": 84,
+            "total_orders": 145,
+            "ontime_orders": 80,
+            "late_orders": 4,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 0,
+            "recon_total": 0,
+            "useful_work": 113758.8,
+            "total_battery_used": 3288.11,
+            "efficiency_raw": 34.6,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 3,
+            "HEAVY": 0,
+            "total_cost": 730,
+            "budget": 750,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 187.5,
+          "avg_tick_ms": 0.847,
+          "max_tick_ms": 2.068,
+          "errors_sample": [],
+          "wall_s": 0.24
+        },
+        "check2_extra_nfz": {
+          "set": "stress",
+          "scenario_id": "check2_extra_nfz",
+          "scenario_name": "Check2 Extra NFZ",
+          "score": 565.33,
+          "components": {
+            "delivery_value": 215.62,
+            "ontime_sla": 116.47,
+            "energy_efficiency": 96.68,
+            "fleet_safety": 125.0,
+            "early_bonus": 11.56
+          },
+          "stats": {
+            "delivered_orders": 75,
+            "total_orders": 145,
+            "ontime_orders": 68,
+            "late_orders": 7,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 170925.99,
+            "total_battery_used": 4326.58,
+            "efficiency_raw": 39.51,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 6,
+            "RUNNER": 5,
+            "HEAVY": 0,
+            "total_cost": 1030,
+            "budget": 1100,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 500.0,
+          "avg_tick_ms": 2.239,
+          "max_tick_ms": 6.767,
+          "errors_sample": [],
+          "wall_s": 0.59
+        },
+        "check2_extra_storm": {
+          "set": "stress",
+          "scenario_id": "check2_extra_storm",
+          "scenario_name": "Check2 Extra Storm",
+          "score": 671.68,
+          "components": {
+            "delivery_value": 285.85,
+            "ontime_sla": 151.2,
+            "energy_efficiency": 94.47,
+            "fleet_safety": 125.0,
+            "early_bonus": 15.16
+          },
+          "stats": {
+            "delivered_orders": 110,
+            "total_orders": 160,
+            "ontime_orders": 97,
+            "late_orders": 13,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 133462.65,
+            "total_battery_used": 3555.3,
+            "efficiency_raw": 37.54,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 5,
+            "HEAVY": 0,
+            "total_cost": 950,
+            "budget": 1000,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 343.75,
+          "avg_tick_ms": 1.541,
+          "max_tick_ms": 4.359,
+          "errors_sample": [],
+          "wall_s": 0.42
+        },
+        "check2_heavier_orders": {
+          "set": "stress",
+          "scenario_id": "check2_heavier_orders",
+          "scenario_name": "Check2 Heavier Orders",
+          "score": 633.23,
+          "components": {
+            "delivery_value": 261.15,
+            "ontime_sla": 138.42,
+            "energy_efficiency": 94.49,
+            "fleet_safety": 125.0,
+            "early_bonus": 14.17
+          },
+          "stats": {
+            "delivered_orders": 98,
+            "total_orders": 160,
+            "ontime_orders": 88,
+            "late_orders": 10,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 129391.69,
+            "total_battery_used": 3445.39,
+            "efficiency_raw": 37.56,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 5,
+            "HEAVY": 0,
+            "total_cost": 950,
+            "budget": 1000,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 328.12,
+          "avg_tick_ms": 1.291,
+          "max_tick_ms": 4.301,
+          "errors_sample": [],
+          "wall_s": 0.35
+        },
+        "check2_one_pad": {
+          "set": "stress",
+          "scenario_id": "check2_one_pad",
+          "scenario_name": "Check2 One Pad Per Hub",
+          "score": 629.91,
+          "components": {
+            "delivery_value": 260.48,
+            "ontime_sla": 135.23,
+            "energy_efficiency": 93.4,
+            "fleet_safety": 125.0,
+            "early_bonus": 15.8
+          },
+          "stats": {
+            "delivered_orders": 102,
+            "total_orders": 155,
+            "ontime_orders": 92,
+            "late_orders": 10,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 140445.46,
+            "total_battery_used": 3834.62,
+            "efficiency_raw": 36.63,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 6,
+            "RUNNER": 5,
+            "HEAVY": 0,
+            "total_cost": 1030,
+            "budget": 1050,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 531.25,
+          "avg_tick_ms": 2.162,
+          "max_tick_ms": 6.891,
+          "errors_sample": [],
+          "wall_s": 0.57
+        }
+      },
+      "errors": {},
+      "aggregate_stress": {
+        "final_score": 606.33,
+        "avg_score": 623.9,
+        "min_score": 565.33,
+        "n": 5,
+        "total_score": 3119.51,
+        "total_crashes": 0,
+        "total_nfz": 0,
+        "total_invalid": 0
+      }
+    },
+    {
+      "bot": "bot_v2.py",
+      "bot_path": "custom_bot/bot_v2.py",
+      "file": "bot_v2",
+      "security_ok": true,
+      "security_errors": [],
+      "results": {
+        "check2_budget_cut": {
+          "set": "stress",
+          "scenario_id": "check2_budget_cut",
+          "scenario_name": "Check2 Budget Cut",
+          "score": 585.63,
+          "components": {
+            "delivery_value": 236.98,
+            "ontime_sla": 124.4,
+            "energy_efficiency": 90.14,
+            "fleet_safety": 125.0,
+            "early_bonus": 9.11
+          },
+          "stats": {
+            "delivered_orders": 77,
+            "total_orders": 145,
+            "ontime_orders": 68,
+            "late_orders": 9,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 0,
+            "recon_total": 0,
+            "useful_work": 103256.29,
+            "total_battery_used": 3037.67,
+            "efficiency_raw": 33.99,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 3,
+            "RUNNER": 3,
+            "HEAVY": 1,
+            "total_cost": 720,
+            "budget": 750,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 15.62,
+          "cpu_total_ms": 234.38,
+          "avg_tick_ms": 0.953,
+          "max_tick_ms": 2.292,
+          "errors_sample": [],
+          "wall_s": 0.27
+        },
+        "check2_extra_nfz": {
+          "set": "stress",
+          "scenario_id": "check2_extra_nfz",
+          "scenario_name": "Check2 Extra NFZ",
+          "score": 568.08,
+          "components": {
+            "delivery_value": 225.11,
+            "ontime_sla": 112.58,
+            "energy_efficiency": 95.87,
+            "fleet_safety": 125.0,
+            "early_bonus": 9.52
+          },
+          "stats": {
+            "delivered_orders": 72,
+            "total_orders": 145,
+            "ontime_orders": 61,
+            "late_orders": 11,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 160327.88,
+            "total_battery_used": 4135.32,
+            "efficiency_raw": 38.77,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 4,
+            "RUNNER": 4,
+            "HEAVY": 2,
+            "total_cost": 1060,
+            "budget": 1100,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 15.62,
+          "cpu_total_ms": 609.38,
+          "avg_tick_ms": 2.411,
+          "max_tick_ms": 5.572,
+          "errors_sample": [],
+          "wall_s": 0.63
+        },
+        "check2_extra_storm": {
+          "set": "stress",
+          "scenario_id": "check2_extra_storm",
+          "scenario_name": "Check2 Extra Storm",
+          "score": 650.25,
+          "components": {
+            "delivery_value": 274.34,
+            "ontime_sla": 142.33,
+            "energy_efficiency": 93.33,
+            "fleet_safety": 125.0,
+            "early_bonus": 15.25
+          },
+          "stats": {
+            "delivered_orders": 106,
+            "total_orders": 160,
+            "ontime_orders": 92,
+            "late_orders": 14,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 134621.58,
+            "total_battery_used": 3681.21,
+            "efficiency_raw": 36.57,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 4,
+            "HEAVY": 1,
+            "total_cost": 990,
+            "budget": 1000,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 15.62,
+          "cpu_total_ms": 406.25,
+          "avg_tick_ms": 1.713,
+          "max_tick_ms": 5.061,
+          "errors_sample": [],
+          "wall_s": 0.46
+        },
+        "check2_heavier_orders": {
+          "set": "stress",
+          "scenario_id": "check2_heavier_orders",
+          "scenario_name": "Check2 Heavier Orders",
+          "score": 614.83,
+          "components": {
+            "delivery_value": 254.56,
+            "ontime_sla": 126.69,
+            "energy_efficiency": 94.75,
+            "fleet_safety": 125.0,
+            "early_bonus": 13.83
+          },
+          "stats": {
+            "delivered_orders": 102,
+            "total_orders": 160,
+            "ontime_orders": 84,
+            "late_orders": 18,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 134448.87,
+            "total_battery_used": 3558.74,
+            "efficiency_raw": 37.78,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 4,
+            "HEAVY": 1,
+            "total_cost": 990,
+            "budget": 1000,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 15.62,
+          "cpu_total_ms": 375.0,
+          "avg_tick_ms": 1.404,
+          "max_tick_ms": 3.457,
+          "errors_sample": [],
+          "wall_s": 0.38
+        },
+        "check2_one_pad": {
+          "set": "stress",
+          "scenario_id": "check2_one_pad",
+          "scenario_name": "Check2 One Pad Per Hub",
+          "score": 603.49,
+          "components": {
+            "delivery_value": 247.16,
+            "ontime_sla": 125.91,
+            "energy_efficiency": 91.78,
+            "fleet_safety": 125.0,
+            "early_bonus": 13.64
+          },
+          "stats": {
+            "delivered_orders": 99,
+            "total_orders": 155,
+            "ontime_orders": 85,
+            "late_orders": 14,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 134302.98,
+            "total_battery_used": 3805.68,
+            "efficiency_raw": 35.29,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 4,
+            "RUNNER": 5,
+            "HEAVY": 1,
+            "total_cost": 1020,
+            "budget": 1050,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 15.62,
+          "cpu_total_ms": 484.38,
+          "avg_tick_ms": 2.027,
+          "max_tick_ms": 4.487,
+          "errors_sample": [],
+          "wall_s": 0.54
+        }
+      },
+      "errors": {},
+      "aggregate_stress": {
+        "final_score": 593.54,
+        "avg_score": 604.46,
+        "min_score": 568.08,
+        "n": 5,
+        "total_score": 3022.28,
+        "total_crashes": 0,
+        "total_nfz": 0,
+        "total_invalid": 0
+      }
+    },
+    {
+      "bot": "core.py",
+      "bot_path": "custom_bot/core.py",
+      "file": "core",
+      "security_ok": true,
+      "security_errors": [],
+      "results": {
+        "check2_budget_cut": {
+          "set": "stress",
+          "scenario_id": "check2_budget_cut",
+          "scenario_name": "Check2 Budget Cut",
+          "score": 524.02,
+          "components": {
+            "delivery_value": 209.78,
+            "ontime_sla": 113.2,
+            "energy_efficiency": 91.73,
+            "fleet_safety": 100.0,
+            "early_bonus": 9.31
+          },
+          "stats": {
+            "delivered_orders": 65,
+            "total_orders": 145,
+            "ontime_orders": 60,
+            "late_orders": 5,
+            "crashed_drones": 1,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 0,
+            "recon_total": 0,
+            "useful_work": 92556.12,
+            "total_battery_used": 2625.87,
+            "efficiency_raw": 35.25,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 1,
+            "RUNNER": 3,
+            "HEAVY": 2,
+            "total_cost": 710,
+            "budget": 750,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 218.75,
+          "avg_tick_ms": 1.048,
+          "max_tick_ms": 2.986,
+          "errors_sample": [],
+          "wall_s": 0.29
+        },
+        "check2_extra_nfz": {
+          "set": "stress",
+          "scenario_id": "check2_extra_nfz",
+          "scenario_name": "Check2 Extra NFZ",
+          "score": 561.04,
+          "components": {
+            "delivery_value": 216.68,
+            "ontime_sla": 113.43,
+            "energy_efficiency": 94.61,
+            "fleet_safety": 125.0,
+            "early_bonus": 11.32
+          },
+          "stats": {
+            "delivered_orders": 72,
+            "total_orders": 145,
+            "ontime_orders": 60,
+            "late_orders": 12,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 155206.73,
+            "total_battery_used": 4120.76,
+            "efficiency_raw": 37.66,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 3,
+            "RUNNER": 5,
+            "HEAVY": 2,
+            "total_cost": 1090,
+            "budget": 1100,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 671.88,
+          "avg_tick_ms": 2.708,
+          "max_tick_ms": 5.697,
+          "errors_sample": [],
+          "wall_s": 0.7
+        },
+        "check2_extra_storm": {
+          "set": "stress",
+          "scenario_id": "check2_extra_storm",
+          "scenario_name": "Check2 Extra Storm",
+          "score": 619.03,
+          "components": {
+            "delivery_value": 258.18,
+            "ontime_sla": 127.78,
+            "energy_efficiency": 95.86,
+            "fleet_safety": 125.0,
+            "early_bonus": 12.21
+          },
+          "stats": {
+            "delivered_orders": 107,
+            "total_orders": 160,
+            "ontime_orders": 86,
+            "late_orders": 21,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 132531.39,
+            "total_battery_used": 3419.3,
+            "efficiency_raw": 38.76,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 3,
+            "RUNNER": 4,
+            "HEAVY": 2,
+            "total_cost": 980,
+            "budget": 1000,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 421.88,
+          "avg_tick_ms": 1.675,
+          "max_tick_ms": 4.128,
+          "errors_sample": [],
+          "wall_s": 0.45
+        },
+        "check2_heavier_orders": {
+          "set": "stress",
+          "scenario_id": "check2_heavier_orders",
+          "scenario_name": "Check2 Heavier Orders",
+          "score": 593.56,
+          "components": {
+            "delivery_value": 241.47,
+            "ontime_sla": 121.2,
+            "energy_efficiency": 93.98,
+            "fleet_safety": 125.0,
+            "early_bonus": 11.91
+          },
+          "stats": {
+            "delivered_orders": 99,
+            "total_orders": 160,
+            "ontime_orders": 82,
+            "late_orders": 17,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 131704.79,
+            "total_battery_used": 3547.98,
+            "efficiency_raw": 37.12,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 3,
+            "RUNNER": 4,
+            "HEAVY": 2,
+            "total_cost": 980,
+            "budget": 1000,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 343.75,
+          "avg_tick_ms": 1.411,
+          "max_tick_ms": 3.161,
+          "errors_sample": [],
+          "wall_s": 0.38
+        },
+        "check2_one_pad": {
+          "set": "stress",
+          "scenario_id": "check2_one_pad",
+          "scenario_name": "Check2 One Pad Per Hub",
+          "score": 610.42,
+          "components": {
+            "delivery_value": 250.4,
+            "ontime_sla": 128.48,
+            "energy_efficiency": 92.71,
+            "fleet_safety": 125.0,
+            "early_bonus": 13.83
+          },
+          "stats": {
+            "delivered_orders": 95,
+            "total_orders": 155,
+            "ontime_orders": 82,
+            "late_orders": 13,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 126669.22,
+            "total_battery_used": 3513.75,
+            "efficiency_raw": 36.05,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 2,
+            "RUNNER": 5,
+            "HEAVY": 2,
+            "total_cost": 1010,
+            "budget": 1050,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 546.88,
+          "avg_tick_ms": 2.2,
+          "max_tick_ms": 6.55,
+          "errors_sample": [],
+          "wall_s": 0.58
+        }
+      },
+      "errors": {},
+      "aggregate_stress": {
+        "final_score": 564.34,
+        "avg_score": 581.61,
+        "min_score": 524.02,
+        "n": 5,
+        "total_score": 2908.07,
+        "total_crashes": 1,
+        "total_nfz": 0,
+        "total_invalid": 0
+      }
+    },
+    {
+      "bot": "improved bot.py",
+      "bot_path": "custom_bot/improved bot.py",
+      "file": "improved bot",
+      "security_ok": true,
+      "security_errors": [],
+      "results": {
+        "check2_budget_cut": {
+          "set": "stress",
+          "scenario_id": "check2_budget_cut",
+          "scenario_name": "Check2 Budget Cut",
+          "score": 476.53,
+          "components": {
+            "delivery_value": 177.44,
+            "ontime_sla": 95.83,
+            "energy_efficiency": 70.38,
+            "fleet_safety": 125.0,
+            "early_bonus": 7.88
+          },
+          "stats": {
+            "delivered_orders": 58,
+            "total_orders": 145,
+            "ontime_orders": 54,
+            "late_orders": 4,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 0,
+            "recon_total": 0,
+            "useful_work": 74473.93,
+            "total_battery_used": 3459.63,
+            "efficiency_raw": 21.53,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 4,
+            "RUNNER": 2,
+            "HEAVY": 1,
+            "total_cost": 690,
+            "budget": 750,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 93.75,
+          "avg_tick_ms": 0.349,
+          "max_tick_ms": 0.9,
+          "errors_sample": [],
+          "wall_s": 0.13
+        },
+        "check2_extra_nfz": {
+          "set": "stress",
+          "scenario_id": "check2_extra_nfz",
+          "scenario_name": "Check2 Extra NFZ",
+          "score": 344.62,
+          "components": {
+            "delivery_value": 169.26,
+            "ontime_sla": 90.11,
+            "energy_efficiency": 75.5,
+            "fleet_safety": 0.0,
+            "early_bonus": 9.75
+          },
+          "stats": {
+            "delivered_orders": 47,
+            "total_orders": 145,
+            "ontime_orders": 44,
+            "late_orders": 3,
+            "crashed_drones": 2,
+            "nfz_violations": 14,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 74747.03,
+            "total_battery_used": 3078.59,
+            "efficiency_raw": 24.28,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 7,
+            "RUNNER": 2,
+            "HEAVY": 2,
+            "total_cost": 1080,
+            "budget": 1100,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 109.38,
+          "avg_tick_ms": 0.477,
+          "max_tick_ms": 1.08,
+          "errors_sample": [],
+          "wall_s": 0.16
+        },
+        "check2_extra_storm": {
+          "set": "stress",
+          "scenario_id": "check2_extra_storm",
+          "scenario_name": "Check2 Extra Storm",
+          "score": 538.74,
+          "components": {
+            "delivery_value": 242.52,
+            "ontime_sla": 121.11,
+            "energy_efficiency": 87.52,
+            "fleet_safety": 75.0,
+            "early_bonus": 12.59
+          },
+          "stats": {
+            "delivered_orders": 96,
+            "total_orders": 160,
+            "ontime_orders": 79,
+            "late_orders": 17,
+            "crashed_drones": 1,
+            "nfz_violations": 4,
+            "invalid_actions": 0,
+            "recon_scanned": 0,
+            "recon_total": 1,
+            "useful_work": 118395.23,
+            "total_battery_used": 3697.9,
+            "efficiency_raw": 32.02,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 6,
+            "RUNNER": 2,
+            "HEAVY": 2,
+            "total_cost": 1000,
+            "budget": 1000,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 125.0,
+          "avg_tick_ms": 0.534,
+          "max_tick_ms": 1.482,
+          "errors_sample": [],
+          "wall_s": 0.17
+        },
+        "check2_heavier_orders": {
+          "set": "stress",
+          "scenario_id": "check2_heavier_orders",
+          "scenario_name": "Check2 Heavier Orders",
+          "score": 488.92,
+          "components": {
+            "delivery_value": 220.83,
+            "ontime_sla": 118.75,
+            "energy_efficiency": 87.04,
+            "fleet_safety": 50.0,
+            "early_bonus": 12.3
+          },
+          "stats": {
+            "delivered_orders": 82,
+            "total_orders": 160,
+            "ontime_orders": 75,
+            "late_orders": 7,
+            "crashed_drones": 2,
+            "nfz_violations": 4,
+            "invalid_actions": 0,
+            "recon_scanned": 0,
+            "recon_total": 1,
+            "useful_work": 106291.28,
+            "total_battery_used": 3356.87,
+            "efficiency_raw": 31.66,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 6,
+            "RUNNER": 2,
+            "HEAVY": 2,
+            "total_cost": 1000,
+            "budget": 1000,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 109.38,
+          "avg_tick_ms": 0.454,
+          "max_tick_ms": 1.443,
+          "errors_sample": [],
+          "wall_s": 0.15
+        },
+        "check2_one_pad": {
+          "set": "stress",
+          "scenario_id": "check2_one_pad",
+          "scenario_name": "Check2 One Pad Per Hub",
+          "score": 548.72,
+          "components": {
+            "delivery_value": 217.2,
+            "ontime_sla": 112.37,
+            "energy_efficiency": 82.01,
+            "fleet_safety": 125.0,
+            "early_bonus": 12.14
+          },
+          "stats": {
+            "delivered_orders": 87,
+            "total_orders": 155,
+            "ontime_orders": 75,
+            "late_orders": 12,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 108569.27,
+            "total_battery_used": 3846.7,
+            "efficiency_raw": 28.22,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 6,
+            "RUNNER": 2,
+            "HEAVY": 2,
+            "total_cost": 1000,
+            "budget": 1050,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 109.38,
+          "avg_tick_ms": 0.535,
+          "max_tick_ms": 1.326,
+          "errors_sample": [],
+          "wall_s": 0.18
+        }
+      },
+      "errors": {},
+      "aggregate_stress": {
+        "final_score": 439.04,
+        "avg_score": 479.51,
+        "min_score": 344.62,
+        "n": 5,
+        "total_score": 2397.53,
+        "total_crashes": 5,
+        "total_nfz": 22,
+        "total_invalid": 0
+      }
+    },
+    {
+      "bot": "bot_aegis.py",
+      "bot_path": "my_bots/bot_aegis.py",
+      "file": "bot_aegis",
+      "security_ok": true,
+      "security_errors": [],
+      "results": {
+        "check2_budget_cut": {
+          "set": "stress",
+          "scenario_id": "check2_budget_cut",
+          "scenario_name": "Check2 Budget Cut",
+          "score": 609.9,
+          "components": {
+            "delivery_value": 246.2,
+            "ontime_sla": 133.3,
+            "energy_efficiency": 92.43,
+            "fleet_safety": 125.0,
+            "early_bonus": 12.97
+          },
+          "stats": {
+            "delivered_orders": 82,
+            "total_orders": 145,
+            "ontime_orders": 78,
+            "late_orders": 4,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 0,
+            "recon_total": 0,
+            "useful_work": 110096.55,
+            "total_battery_used": 3073.61,
+            "efficiency_raw": 35.82,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 3,
+            "HEAVY": 0,
+            "total_cost": 730,
+            "budget": 750,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 406.25,
+          "avg_tick_ms": 1.87,
+          "max_tick_ms": 7.182,
+          "errors_sample": [],
+          "wall_s": 0.49
+        },
+        "check2_extra_nfz": {
+          "set": "stress",
+          "scenario_id": "check2_extra_nfz",
+          "scenario_name": "Check2 Extra NFZ",
+          "score": 568.14,
+          "components": {
+            "delivery_value": 217.15,
+            "ontime_sla": 116.98,
+            "energy_efficiency": 96.94,
+            "fleet_safety": 125.0,
+            "early_bonus": 12.07
+          },
+          "stats": {
+            "delivered_orders": 71,
+            "total_orders": 145,
+            "ontime_orders": 65,
+            "late_orders": 6,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 146045.92,
+            "total_battery_used": 3674.83,
+            "efficiency_raw": 39.74,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 5,
+            "HEAVY": 1,
+            "total_cost": 1100,
+            "budget": 1100,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 953.12,
+          "avg_tick_ms": 4.126,
+          "max_tick_ms": 8.068,
+          "errors_sample": [],
+          "wall_s": 1.04
+        },
+        "check2_extra_storm": {
+          "set": "stress",
+          "scenario_id": "check2_extra_storm",
+          "scenario_name": "Check2 Extra Storm",
+          "score": 664.79,
+          "components": {
+            "delivery_value": 284.76,
+            "ontime_sla": 145.06,
+            "energy_efficiency": 95.85,
+            "fleet_safety": 125.0,
+            "early_bonus": 14.12
+          },
+          "stats": {
+            "delivered_orders": 114,
+            "total_orders": 160,
+            "ontime_orders": 94,
+            "late_orders": 20,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 145623.9,
+            "total_battery_used": 3758.1,
+            "efficiency_raw": 38.75,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 4,
+            "HEAVY": 1,
+            "total_cost": 990,
+            "budget": 1000,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 1093.75,
+          "avg_tick_ms": 4.654,
+          "max_tick_ms": 14.72,
+          "errors_sample": [],
+          "wall_s": 1.17
+        },
+        "check2_heavier_orders": {
+          "set": "stress",
+          "scenario_id": "check2_heavier_orders",
+          "scenario_name": "Check2 Heavier Orders",
+          "score": 637.08,
+          "components": {
+            "delivery_value": 264.76,
+            "ontime_sla": 139.67,
+            "energy_efficiency": 93.17,
+            "fleet_safety": 125.0,
+            "early_bonus": 14.48
+          },
+          "stats": {
+            "delivered_orders": 101,
+            "total_orders": 160,
+            "ontime_orders": 89,
+            "late_orders": 12,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 131783.4,
+            "total_battery_used": 3617.03,
+            "efficiency_raw": 36.43,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 4,
+            "HEAVY": 1,
+            "total_cost": 990,
+            "budget": 1000,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 765.62,
+          "avg_tick_ms": 3.332,
+          "max_tick_ms": 9.356,
+          "errors_sample": [],
+          "wall_s": 0.85
+        },
+        "check2_one_pad": {
+          "set": "stress",
+          "scenario_id": "check2_one_pad",
+          "scenario_name": "Check2 One Pad Per Hub",
+          "score": 617.34,
+          "components": {
+            "delivery_value": 256.93,
+            "ontime_sla": 126.18,
+            "energy_efficiency": 94.39,
+            "fleet_safety": 125.0,
+            "early_bonus": 14.84
+          },
+          "stats": {
+            "delivered_orders": 103,
+            "total_orders": 155,
+            "ontime_orders": 85,
+            "late_orders": 18,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 145476.55,
+            "total_battery_used": 3882.07,
+            "efficiency_raw": 37.47,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 3,
+            "HEAVY": 2,
+            "total_cost": 1030,
+            "budget": 1050,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 1234.38,
+          "avg_tick_ms": 5.248,
+          "max_tick_ms": 13.502,
+          "errors_sample": [],
+          "wall_s": 1.32
+        }
+      },
+      "errors": {},
+      "aggregate_stress": {
+        "final_score": 604.06,
+        "avg_score": 619.45,
+        "min_score": 568.14,
+        "n": 5,
+        "total_score": 3097.25,
+        "total_crashes": 0,
+        "total_nfz": 0,
+        "total_invalid": 0
+      }
+    },
+    {
+      "bot": "bot_lancer.py",
+      "bot_path": "my_bots/bot_lancer.py",
+      "file": "bot_lancer",
+      "security_ok": true,
+      "security_errors": [],
+      "results": {
+        "check2_budget_cut": {
+          "set": "stress",
+          "scenario_id": "check2_budget_cut",
+          "scenario_name": "Check2 Budget Cut",
+          "score": 610.75,
+          "components": {
+            "delivery_value": 246.82,
+            "ontime_sla": 133.3,
+            "energy_efficiency": 92.93,
+            "fleet_safety": 125.0,
+            "early_bonus": 12.7
+          },
+          "stats": {
+            "delivered_orders": 83,
+            "total_orders": 145,
+            "ontime_orders": 78,
+            "late_orders": 5,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 0,
+            "recon_total": 0,
+            "useful_work": 112054.48,
+            "total_battery_used": 3092.8,
+            "efficiency_raw": 36.23,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 3,
+            "HEAVY": 0,
+            "total_cost": 730,
+            "budget": 750,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 15.62,
+          "cpu_total_ms": 453.12,
+          "avg_tick_ms": 1.828,
+          "max_tick_ms": 6.237,
+          "errors_sample": [],
+          "wall_s": 0.48
+        },
+        "check2_extra_nfz": {
+          "set": "stress",
+          "scenario_id": "check2_extra_nfz",
+          "scenario_name": "Check2 Extra NFZ",
+          "score": 563.98,
+          "components": {
+            "delivery_value": 214.82,
+            "ontime_sla": 115.07,
+            "energy_efficiency": 97.28,
+            "fleet_safety": 125.0,
+            "early_bonus": 11.81
+          },
+          "stats": {
+            "delivered_orders": 71,
+            "total_orders": 145,
+            "ontime_orders": 66,
+            "late_orders": 5,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 141263.33,
+            "total_battery_used": 3527.01,
+            "efficiency_raw": 40.05,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 5,
+            "HEAVY": 1,
+            "total_cost": 1100,
+            "budget": 1100,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 15.62,
+          "cpu_total_ms": 937.5,
+          "avg_tick_ms": 4.067,
+          "max_tick_ms": 8.566,
+          "errors_sample": [],
+          "wall_s": 1.03
+        },
+        "check2_extra_storm": {
+          "set": "stress",
+          "scenario_id": "check2_extra_storm",
+          "scenario_name": "Check2 Extra Storm",
+          "score": 664.61,
+          "components": {
+            "delivery_value": 283.74,
+            "ontime_sla": 144.51,
+            "energy_efficiency": 95.77,
+            "fleet_safety": 125.0,
+            "early_bonus": 15.59
+          },
+          "stats": {
+            "delivered_orders": 112,
+            "total_orders": 160,
+            "ontime_orders": 94,
+            "late_orders": 18,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 145212.03,
+            "total_battery_used": 3753.91,
+            "efficiency_raw": 38.68,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 4,
+            "HEAVY": 1,
+            "total_cost": 990,
+            "budget": 1000,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 15.62,
+          "cpu_total_ms": 1140.62,
+          "avg_tick_ms": 4.648,
+          "max_tick_ms": 13.482,
+          "errors_sample": [],
+          "wall_s": 1.17
+        },
+        "check2_heavier_orders": {
+          "set": "stress",
+          "scenario_id": "check2_heavier_orders",
+          "scenario_name": "Check2 Heavier Orders",
+          "score": 641.13,
+          "components": {
+            "delivery_value": 268.13,
+            "ontime_sla": 138.63,
+            "energy_efficiency": 95.32,
+            "fleet_safety": 125.0,
+            "early_bonus": 14.05
+          },
+          "stats": {
+            "delivered_orders": 106,
+            "total_orders": 160,
+            "ontime_orders": 91,
+            "late_orders": 15,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 140665.75,
+            "total_battery_used": 3674.67,
+            "efficiency_raw": 38.28,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 4,
+            "HEAVY": 1,
+            "total_cost": 990,
+            "budget": 1000,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 15.62,
+          "cpu_total_ms": 703.12,
+          "avg_tick_ms": 3.054,
+          "max_tick_ms": 7.687,
+          "errors_sample": [],
+          "wall_s": 0.78
+        },
+        "check2_one_pad": {
+          "set": "stress",
+          "scenario_id": "check2_one_pad",
+          "scenario_name": "Check2 One Pad Per Hub",
+          "score": 616.8,
+          "components": {
+            "delivery_value": 253.63,
+            "ontime_sla": 130.31,
+            "energy_efficiency": 93.3,
+            "fleet_safety": 125.0,
+            "early_bonus": 14.56
+          },
+          "stats": {
+            "delivered_orders": 101,
+            "total_orders": 155,
+            "ontime_orders": 86,
+            "late_orders": 15,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 136537.79,
+            "total_battery_used": 3736.08,
+            "efficiency_raw": 36.55,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 4,
+            "RUNNER": 5,
+            "HEAVY": 1,
+            "total_cost": 1020,
+            "budget": 1050,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 15.62,
+          "cpu_total_ms": 1093.75,
+          "avg_tick_ms": 4.656,
+          "max_tick_ms": 11.831,
+          "errors_sample": [],
+          "wall_s": 1.17
+        }
+      },
+      "errors": {},
+      "aggregate_stress": {
+        "final_score": 602.81,
+        "avg_score": 619.45,
+        "min_score": 563.98,
+        "n": 5,
+        "total_score": 3097.27,
+        "total_crashes": 0,
+        "total_nfz": 0,
+        "total_invalid": 0
+      }
+    },
+    {
+      "bot": "bot_bulwark.py",
+      "bot_path": "my_bots/bot_bulwark.py",
+      "file": "bot_bulwark",
+      "security_ok": true,
+      "security_errors": [],
+      "results": {
+        "check2_budget_cut": {
+          "set": "stress",
+          "scenario_id": "check2_budget_cut",
+          "scenario_name": "Check2 Budget Cut",
+          "score": 580.29,
+          "components": {
+            "delivery_value": 231.81,
+            "ontime_sla": 119.48,
+            "energy_efficiency": 93.42,
+            "fleet_safety": 125.0,
+            "early_bonus": 10.58
+          },
+          "stats": {
+            "delivered_orders": 78,
+            "total_orders": 145,
+            "ontime_orders": 70,
+            "late_orders": 8,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 0,
+            "recon_total": 0,
+            "useful_work": 111164.0,
+            "total_battery_used": 3033.74,
+            "efficiency_raw": 36.64,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 4,
+            "RUNNER": 1,
+            "HEAVY": 2,
+            "total_cost": 730,
+            "budget": 750,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 15.62,
+          "cpu_total_ms": 609.38,
+          "avg_tick_ms": 2.606,
+          "max_tick_ms": 8.705,
+          "errors_sample": [],
+          "wall_s": 0.67
+        },
+        "check2_extra_nfz": {
+          "set": "stress",
+          "scenario_id": "check2_extra_nfz",
+          "scenario_name": "Check2 Extra NFZ",
+          "score": 578.1,
+          "components": {
+            "delivery_value": 224.54,
+            "ontime_sla": 118.81,
+            "energy_efficiency": 98.18,
+            "fleet_safety": 125.0,
+            "early_bonus": 11.57
+          },
+          "stats": {
+            "delivered_orders": 74,
+            "total_orders": 145,
+            "ontime_orders": 69,
+            "late_orders": 5,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 145866.29,
+            "total_battery_used": 3567.01,
+            "efficiency_raw": 40.89,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 4,
+            "RUNNER": 3,
+            "HEAVY": 3,
+            "total_cost": 1100,
+            "budget": 1100,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 15.62,
+          "cpu_total_ms": 1109.38,
+          "avg_tick_ms": 4.526,
+          "max_tick_ms": 12.711,
+          "errors_sample": [],
+          "wall_s": 1.14
+        },
+        "check2_extra_storm": {
+          "set": "stress",
+          "scenario_id": "check2_extra_storm",
+          "scenario_name": "Check2 Extra Storm",
+          "score": 651.35,
+          "components": {
+            "delivery_value": 274.44,
+            "ontime_sla": 143.09,
+            "energy_efficiency": 94.58,
+            "fleet_safety": 125.0,
+            "early_bonus": 14.24
+          },
+          "stats": {
+            "delivered_orders": 109,
+            "total_orders": 160,
+            "ontime_orders": 93,
+            "late_orders": 16,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 139521.86,
+            "total_battery_used": 3707.33,
+            "efficiency_raw": 37.63,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 6,
+            "RUNNER": 2,
+            "HEAVY": 2,
+            "total_cost": 1000,
+            "budget": 1000,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 15.62,
+          "cpu_total_ms": 1171.88,
+          "avg_tick_ms": 4.756,
+          "max_tick_ms": 9.718,
+          "errors_sample": [],
+          "wall_s": 1.2
+        },
+        "check2_heavier_orders": {
+          "set": "stress",
+          "scenario_id": "check2_heavier_orders",
+          "scenario_name": "Check2 Heavier Orders",
+          "score": 625.94,
+          "components": {
+            "delivery_value": 261.98,
+            "ontime_sla": 130.72,
+            "energy_efficiency": 94.5,
+            "fleet_safety": 125.0,
+            "early_bonus": 13.74
+          },
+          "stats": {
+            "delivered_orders": 103,
+            "total_orders": 160,
+            "ontime_orders": 84,
+            "late_orders": 19,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 141712.13,
+            "total_battery_used": 3772.3,
+            "efficiency_raw": 37.57,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 6,
+            "RUNNER": 2,
+            "HEAVY": 2,
+            "total_cost": 1000,
+            "budget": 1000,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 15.62,
+          "cpu_total_ms": 828.12,
+          "avg_tick_ms": 3.489,
+          "max_tick_ms": 9.135,
+          "errors_sample": [],
+          "wall_s": 0.89
+        },
+        "check2_one_pad": {
+          "set": "stress",
+          "scenario_id": "check2_one_pad",
+          "scenario_name": "Check2 One Pad Per Hub",
+          "score": 614.42,
+          "components": {
+            "delivery_value": 257.29,
+            "ontime_sla": 126.95,
+            "energy_efficiency": 91.02,
+            "fleet_safety": 125.0,
+            "early_bonus": 14.16
+          },
+          "stats": {
+            "delivered_orders": 99,
+            "total_orders": 155,
+            "ontime_orders": 83,
+            "late_orders": 16,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 133424.54,
+            "total_battery_used": 3847.3,
+            "efficiency_raw": 34.68,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 3,
+            "HEAVY": 2,
+            "total_cost": 1030,
+            "budget": 1050,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 15.62,
+          "cpu_total_ms": 1187.5,
+          "avg_tick_ms": 4.911,
+          "max_tick_ms": 14.626,
+          "errors_sample": [],
+          "wall_s": 1.24
+        }
+      },
+      "errors": {},
+      "aggregate_stress": {
+        "final_score": 600.44,
+        "avg_score": 610.02,
+        "min_score": 578.1,
+        "n": 5,
+        "total_score": 3050.1,
+        "total_crashes": 0,
+        "total_nfz": 0,
+        "total_invalid": 0
+      }
+    },
+    {
+      "bot": "bot_aegis_v3.py",
+      "bot_path": "my_bots/bot_aegis_v3.py",
+      "file": "bot_aegis_v3",
+      "security_ok": true,
+      "security_errors": [],
+      "results": {
+        "check2_budget_cut": {
+          "set": "stress",
+          "scenario_id": "check2_budget_cut",
+          "scenario_name": "Check2 Budget Cut",
+          "score": 632.68,
+          "components": {
+            "delivery_value": 260.78,
+            "ontime_sla": 141.02,
+            "energy_efficiency": 92.61,
+            "fleet_safety": 125.0,
+            "early_bonus": 13.27
+          },
+          "stats": {
+            "delivered_orders": 86,
+            "total_orders": 145,
+            "ontime_orders": 81,
+            "late_orders": 5,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 0,
+            "recon_total": 0,
+            "useful_work": 117195.61,
+            "total_battery_used": 3258.19,
+            "efficiency_raw": 35.97,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 3,
+            "HEAVY": 0,
+            "total_cost": 730,
+            "budget": 750,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 15.62,
+          "cpu_total_ms": 500.0,
+          "avg_tick_ms": 2.177,
+          "max_tick_ms": 7.125,
+          "errors_sample": [],
+          "wall_s": 0.57
+        },
+        "check2_extra_nfz": {
+          "set": "stress",
+          "scenario_id": "check2_extra_nfz",
+          "scenario_name": "Check2 Extra NFZ",
+          "score": 568.14,
+          "components": {
+            "delivery_value": 217.15,
+            "ontime_sla": 116.98,
+            "energy_efficiency": 96.94,
+            "fleet_safety": 125.0,
+            "early_bonus": 12.07
+          },
+          "stats": {
+            "delivered_orders": 71,
+            "total_orders": 145,
+            "ontime_orders": 65,
+            "late_orders": 6,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 146045.92,
+            "total_battery_used": 3674.83,
+            "efficiency_raw": 39.74,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 5,
+            "HEAVY": 1,
+            "total_cost": 1100,
+            "budget": 1100,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 15.62,
+          "cpu_total_ms": 953.12,
+          "avg_tick_ms": 4.126,
+          "max_tick_ms": 8.276,
+          "errors_sample": [],
+          "wall_s": 1.05
+        },
+        "check2_extra_storm": {
+          "set": "stress",
+          "scenario_id": "check2_extra_storm",
+          "scenario_name": "Check2 Extra Storm",
+          "score": 664.79,
+          "components": {
+            "delivery_value": 284.76,
+            "ontime_sla": 145.06,
+            "energy_efficiency": 95.85,
+            "fleet_safety": 125.0,
+            "early_bonus": 14.12
+          },
+          "stats": {
+            "delivered_orders": 114,
+            "total_orders": 160,
+            "ontime_orders": 94,
+            "late_orders": 20,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 145623.9,
+            "total_battery_used": 3758.1,
+            "efficiency_raw": 38.75,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 4,
+            "HEAVY": 1,
+            "total_cost": 990,
+            "budget": 1000,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 31.25,
+          "cpu_total_ms": 1171.88,
+          "avg_tick_ms": 4.89,
+          "max_tick_ms": 13.281,
+          "errors_sample": [],
+          "wall_s": 1.24
+        },
+        "check2_heavier_orders": {
+          "set": "stress",
+          "scenario_id": "check2_heavier_orders",
+          "scenario_name": "Check2 Heavier Orders",
+          "score": 638.39,
+          "components": {
+            "delivery_value": 266.42,
+            "ontime_sla": 138.86,
+            "energy_efficiency": 93.8,
+            "fleet_safety": 125.0,
+            "early_bonus": 14.31
+          },
+          "stats": {
+            "delivered_orders": 103,
+            "total_orders": 160,
+            "ontime_orders": 90,
+            "late_orders": 13,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 134581.61,
+            "total_battery_used": 3640.35,
+            "efficiency_raw": 36.97,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 4,
+            "HEAVY": 1,
+            "total_cost": 990,
+            "budget": 1000,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 15.62,
+          "cpu_total_ms": 812.5,
+          "avg_tick_ms": 3.376,
+          "max_tick_ms": 10.974,
+          "errors_sample": [],
+          "wall_s": 0.87
+        },
+        "check2_one_pad": {
+          "set": "stress",
+          "scenario_id": "check2_one_pad",
+          "scenario_name": "Check2 One Pad Per Hub",
+          "score": 615.6,
+          "components": {
+            "delivery_value": 253.54,
+            "ontime_sla": 127.58,
+            "energy_efficiency": 94.82,
+            "fleet_safety": 125.0,
+            "early_bonus": 14.66
+          },
+          "stats": {
+            "delivered_orders": 103,
+            "total_orders": 155,
+            "ontime_orders": 86,
+            "late_orders": 17,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 141566.96,
+            "total_battery_used": 3741.14,
+            "efficiency_raw": 37.84,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 3,
+            "HEAVY": 2,
+            "total_cost": 1030,
+            "budget": 1050,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 15.62,
+          "cpu_total_ms": 1093.75,
+          "avg_tick_ms": 4.882,
+          "max_tick_ms": 14.414,
+          "errors_sample": [],
+          "wall_s": 1.23
+        }
+      },
+      "errors": {},
+      "aggregate_stress": {
+        "final_score": 607.19,
+        "avg_score": 623.92,
+        "min_score": 568.14,
+        "n": 5,
+        "total_score": 3119.6,
+        "total_crashes": 0,
+        "total_nfz": 0,
+        "total_invalid": 0
+      }
+    },
+    {
+      "bot": "bot_aegis_v2.py",
+      "bot_path": "new version/bot_aegis_v2.py",
+      "file": "bot_aegis_v2",
+      "security_ok": true,
+      "security_errors": [],
+      "results": {
+        "check2_budget_cut": {
+          "set": "stress",
+          "scenario_id": "check2_budget_cut",
+          "scenario_name": "Check2 Budget Cut",
+          "score": 621.77,
+          "components": {
+            "delivery_value": 254.85,
+            "ontime_sla": 135.36,
+            "energy_efficiency": 93.73,
+            "fleet_safety": 125.0,
+            "early_bonus": 12.83
+          },
+          "stats": {
+            "delivered_orders": 85,
+            "total_orders": 145,
+            "ontime_orders": 78,
+            "late_orders": 7,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 0,
+            "recon_total": 0,
+            "useful_work": 116199.39,
+            "total_battery_used": 3148.44,
+            "efficiency_raw": 36.91,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 3,
+            "HEAVY": 0,
+            "total_cost": 730,
+            "budget": 750,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 15.62,
+          "cpu_total_ms": 437.5,
+          "avg_tick_ms": 1.941,
+          "max_tick_ms": 6.359,
+          "errors_sample": [],
+          "wall_s": 0.51
+        },
+        "check2_extra_nfz": {
+          "set": "stress",
+          "scenario_id": "check2_extra_nfz",
+          "scenario_name": "Check2 Extra NFZ",
+          "score": 584.26,
+          "components": {
+            "delivery_value": 225.62,
+            "ontime_sla": 122.76,
+            "energy_efficiency": 98.28,
+            "fleet_safety": 125.0,
+            "early_bonus": 12.6
+          },
+          "stats": {
+            "delivered_orders": 71,
+            "total_orders": 145,
+            "ontime_orders": 65,
+            "late_orders": 6,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 147510.84,
+            "total_battery_used": 3598.28,
+            "efficiency_raw": 40.99,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 5,
+            "HEAVY": 1,
+            "total_cost": 1100,
+            "budget": 1100,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 15.62,
+          "cpu_total_ms": 1000.0,
+          "avg_tick_ms": 4.183,
+          "max_tick_ms": 9.718,
+          "errors_sample": [],
+          "wall_s": 1.06
+        },
+        "check2_extra_storm": {
+          "set": "stress",
+          "scenario_id": "check2_extra_storm",
+          "scenario_name": "Check2 Extra Storm",
+          "score": 673.58,
+          "components": {
+            "delivery_value": 286.33,
+            "ontime_sla": 151.49,
+            "energy_efficiency": 95.04,
+            "fleet_safety": 125.0,
+            "early_bonus": 15.72
+          },
+          "stats": {
+            "delivered_orders": 113,
+            "total_orders": 160,
+            "ontime_orders": 97,
+            "late_orders": 16,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 140518.91,
+            "total_battery_used": 3694.66,
+            "efficiency_raw": 38.03,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 4,
+            "HEAVY": 1,
+            "total_cost": 990,
+            "budget": 1000,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 15.62,
+          "cpu_total_ms": 1093.75,
+          "avg_tick_ms": 4.698,
+          "max_tick_ms": 12.776,
+          "errors_sample": [],
+          "wall_s": 1.19
+        },
+        "check2_heavier_orders": {
+          "set": "stress",
+          "scenario_id": "check2_heavier_orders",
+          "scenario_name": "Check2 Heavier Orders",
+          "score": 663.03,
+          "components": {
+            "delivery_value": 278.75,
+            "ontime_sla": 148.53,
+            "energy_efficiency": 95.57,
+            "fleet_safety": 125.0,
+            "early_bonus": 15.18
+          },
+          "stats": {
+            "delivered_orders": 107,
+            "total_orders": 160,
+            "ontime_orders": 96,
+            "late_orders": 11,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 144563.4,
+            "total_battery_used": 3754.93,
+            "efficiency_raw": 38.5,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 4,
+            "HEAVY": 1,
+            "total_cost": 990,
+            "budget": 1000,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 15.62,
+          "cpu_total_ms": 718.75,
+          "avg_tick_ms": 3.23,
+          "max_tick_ms": 8.95,
+          "errors_sample": [],
+          "wall_s": 0.83
+        },
+        "check2_one_pad": {
+          "set": "stress",
+          "scenario_id": "check2_one_pad",
+          "scenario_name": "Check2 One Pad Per Hub",
+          "score": 620.97,
+          "components": {
+            "delivery_value": 258.93,
+            "ontime_sla": 129.58,
+            "energy_efficiency": 92.88,
+            "fleet_safety": 125.0,
+            "early_bonus": 14.58
+          },
+          "stats": {
+            "delivered_orders": 101,
+            "total_orders": 155,
+            "ontime_orders": 85,
+            "late_orders": 16,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 138721.76,
+            "total_battery_used": 3832.73,
+            "efficiency_raw": 36.19,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 3,
+            "HEAVY": 2,
+            "total_cost": 1030,
+            "budget": 1050,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 15.62,
+          "cpu_total_ms": 1156.25,
+          "avg_tick_ms": 4.789,
+          "max_tick_ms": 12.788,
+          "errors_sample": [],
+          "wall_s": 1.21
+        }
+      },
+      "errors": {},
+      "aggregate_stress": {
+        "final_score": 618.18,
+        "avg_score": 632.72,
+        "min_score": 584.26,
+        "n": 5,
+        "total_score": 3163.61,
+        "total_crashes": 0,
+        "total_nfz": 0,
+        "total_invalid": 0
+      }
+    },
+    {
+      "bot": "improved_v3.py",
+      "bot_path": "check2/improvement/bots/improved_v3.py",
+      "file": "improved_v3",
+      "security_ok": true,
+      "security_errors": [],
+      "results": {
+        "check2_budget_cut": {
+          "set": "stress",
+          "scenario_id": "check2_budget_cut",
+          "scenario_name": "Check2 Budget Cut",
+          "score": 590.59,
+          "components": {
+            "delivery_value": 238.97,
+            "ontime_sla": 125.49,
+            "energy_efficiency": 88.64,
+            "fleet_safety": 125.0,
+            "early_bonus": 12.49
+          },
+          "stats": {
+            "delivered_orders": 80,
+            "total_orders": 145,
+            "ontime_orders": 74,
+            "late_orders": 6,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 0,
+            "recon_total": 0,
+            "useful_work": 107015.38,
+            "total_battery_used": 3257.94,
+            "efficiency_raw": 32.85,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 3,
+            "HEAVY": 0,
+            "total_cost": 730,
+            "budget": 750,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 187.5,
+          "avg_tick_ms": 0.796,
+          "max_tick_ms": 1.933,
+          "errors_sample": [],
+          "wall_s": 0.23
+        },
+        "check2_extra_nfz": {
+          "set": "stress",
+          "scenario_id": "check2_extra_nfz",
+          "scenario_name": "Check2 Extra NFZ",
+          "score": 580.5,
+          "components": {
+            "delivery_value": 223.94,
+            "ontime_sla": 121.35,
+            "energy_efficiency": 98.13,
+            "fleet_safety": 125.0,
+            "early_bonus": 12.08
+          },
+          "stats": {
+            "delivered_orders": 77,
+            "total_orders": 145,
+            "ontime_orders": 69,
+            "late_orders": 8,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 178346.55,
+            "total_battery_used": 4365.62,
+            "efficiency_raw": 40.85,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 6,
+            "RUNNER": 5,
+            "HEAVY": 0,
+            "total_cost": 1030,
+            "budget": 1100,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 468.75,
+          "avg_tick_ms": 1.952,
+          "max_tick_ms": 8.614,
+          "errors_sample": [],
+          "wall_s": 0.51
+        },
+        "check2_extra_storm": {
+          "set": "stress",
+          "scenario_id": "check2_extra_storm",
+          "scenario_name": "Check2 Extra Storm",
+          "score": 661.53,
+          "components": {
+            "delivery_value": 282.06,
+            "ontime_sla": 144.77,
+            "energy_efficiency": 94.57,
+            "fleet_safety": 125.0,
+            "early_bonus": 15.13
+          },
+          "stats": {
+            "delivered_orders": 111,
+            "total_orders": 160,
+            "ontime_orders": 93,
+            "late_orders": 18,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 136360.35,
+            "total_battery_used": 3624.34,
+            "efficiency_raw": 37.62,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 5,
+            "HEAVY": 0,
+            "total_cost": 950,
+            "budget": 1000,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 375.0,
+          "avg_tick_ms": 1.458,
+          "max_tick_ms": 4.442,
+          "errors_sample": [],
+          "wall_s": 0.39
+        },
+        "check2_heavier_orders": {
+          "set": "stress",
+          "scenario_id": "check2_heavier_orders",
+          "scenario_name": "Check2 Heavier Orders",
+          "score": 633.64,
+          "components": {
+            "delivery_value": 262.81,
+            "ontime_sla": 137.16,
+            "energy_efficiency": 94.94,
+            "fleet_safety": 125.0,
+            "early_bonus": 13.73
+          },
+          "stats": {
+            "delivered_orders": 98,
+            "total_orders": 160,
+            "ontime_orders": 87,
+            "late_orders": 11,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 131269.64,
+            "total_battery_used": 3459.48,
+            "efficiency_raw": 37.94,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 5,
+            "HEAVY": 0,
+            "total_cost": 950,
+            "budget": 1000,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 296.88,
+          "avg_tick_ms": 1.25,
+          "max_tick_ms": 3.625,
+          "errors_sample": [],
+          "wall_s": 0.34
+        },
+        "check2_one_pad": {
+          "set": "stress",
+          "scenario_id": "check2_one_pad",
+          "scenario_name": "Check2 One Pad Per Hub",
+          "score": 638.8,
+          "components": {
+            "delivery_value": 265.75,
+            "ontime_sla": 137.87,
+            "energy_efficiency": 94.28,
+            "fleet_safety": 125.0,
+            "early_bonus": 15.9
+          },
+          "stats": {
+            "delivered_orders": 102,
+            "total_orders": 155,
+            "ontime_orders": 89,
+            "late_orders": 13,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 138768.37,
+            "total_battery_used": 3712.48,
+            "efficiency_raw": 37.38,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 6,
+            "RUNNER": 5,
+            "HEAVY": 0,
+            "total_cost": 1030,
+            "budget": 1050,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 484.38,
+          "avg_tick_ms": 1.842,
+          "max_tick_ms": 5.508,
+          "errors_sample": [],
+          "wall_s": 0.49
+        }
+      },
+      "errors": {},
+      "aggregate_stress": {
+        "final_score": 608.86,
+        "avg_score": 621.01,
+        "min_score": 580.5,
+        "n": 5,
+        "total_score": 3105.06,
+        "total_crashes": 0,
+        "total_nfz": 0,
+        "total_invalid": 0
+      }
+    },
+    {
+      "bot": "improved_v2.py",
+      "bot_path": "check2/improvement/bots/improved_v2.py",
+      "file": "improved_v2",
+      "security_ok": true,
+      "security_errors": [],
+      "results": {
+        "check2_budget_cut": {
+          "set": "stress",
+          "scenario_id": "check2_budget_cut",
+          "scenario_name": "Check2 Budget Cut",
+          "score": 590.59,
+          "components": {
+            "delivery_value": 238.97,
+            "ontime_sla": 125.49,
+            "energy_efficiency": 88.64,
+            "fleet_safety": 125.0,
+            "early_bonus": 12.49
+          },
+          "stats": {
+            "delivered_orders": 80,
+            "total_orders": 145,
+            "ontime_orders": 74,
+            "late_orders": 6,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 0,
+            "recon_total": 0,
+            "useful_work": 107015.38,
+            "total_battery_used": 3257.94,
+            "efficiency_raw": 32.85,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 3,
+            "HEAVY": 0,
+            "total_cost": 730,
+            "budget": 750,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 15.62,
+          "cpu_total_ms": 187.5,
+          "avg_tick_ms": 0.788,
+          "max_tick_ms": 1.624,
+          "errors_sample": [],
+          "wall_s": 0.22
+        },
+        "check2_extra_nfz": {
+          "set": "stress",
+          "scenario_id": "check2_extra_nfz",
+          "scenario_name": "Check2 Extra NFZ",
+          "score": 580.5,
+          "components": {
+            "delivery_value": 223.94,
+            "ontime_sla": 121.35,
+            "energy_efficiency": 98.13,
+            "fleet_safety": 125.0,
+            "early_bonus": 12.08
+          },
+          "stats": {
+            "delivered_orders": 77,
+            "total_orders": 145,
+            "ontime_orders": 69,
+            "late_orders": 8,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 178346.55,
+            "total_battery_used": 4365.62,
+            "efficiency_raw": 40.85,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 6,
+            "RUNNER": 5,
+            "HEAVY": 0,
+            "total_cost": 1030,
+            "budget": 1100,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 15.62,
+          "cpu_total_ms": 531.25,
+          "avg_tick_ms": 2.273,
+          "max_tick_ms": 9.898,
+          "errors_sample": [],
+          "wall_s": 0.6
+        },
+        "check2_extra_storm": {
+          "set": "stress",
+          "scenario_id": "check2_extra_storm",
+          "scenario_name": "Check2 Extra Storm",
+          "score": 661.53,
+          "components": {
+            "delivery_value": 282.06,
+            "ontime_sla": 144.77,
+            "energy_efficiency": 94.57,
+            "fleet_safety": 125.0,
+            "early_bonus": 15.13
+          },
+          "stats": {
+            "delivered_orders": 111,
+            "total_orders": 160,
+            "ontime_orders": 93,
+            "late_orders": 18,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 136360.35,
+            "total_battery_used": 3624.34,
+            "efficiency_raw": 37.62,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 5,
+            "HEAVY": 0,
+            "total_cost": 950,
+            "budget": 1000,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 15.62,
+          "cpu_total_ms": 312.5,
+          "avg_tick_ms": 1.299,
+          "max_tick_ms": 3.773,
+          "errors_sample": [],
+          "wall_s": 0.35
+        },
+        "check2_heavier_orders": {
+          "set": "stress",
+          "scenario_id": "check2_heavier_orders",
+          "scenario_name": "Check2 Heavier Orders",
+          "score": 633.64,
+          "components": {
+            "delivery_value": 262.81,
+            "ontime_sla": 137.16,
+            "energy_efficiency": 94.94,
+            "fleet_safety": 125.0,
+            "early_bonus": 13.73
+          },
+          "stats": {
+            "delivered_orders": 98,
+            "total_orders": 160,
+            "ontime_orders": 87,
+            "late_orders": 11,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 131269.64,
+            "total_battery_used": 3459.48,
+            "efficiency_raw": 37.94,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 5,
+            "HEAVY": 0,
+            "total_cost": 950,
+            "budget": 1000,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 15.62,
+          "cpu_total_ms": 281.25,
+          "avg_tick_ms": 1.125,
+          "max_tick_ms": 3.011,
+          "errors_sample": [],
+          "wall_s": 0.31
+        },
+        "check2_one_pad": {
+          "set": "stress",
+          "scenario_id": "check2_one_pad",
+          "scenario_name": "Check2 One Pad Per Hub",
+          "score": 638.8,
+          "components": {
+            "delivery_value": 265.75,
+            "ontime_sla": 137.87,
+            "energy_efficiency": 94.28,
+            "fleet_safety": 125.0,
+            "early_bonus": 15.9
+          },
+          "stats": {
+            "delivered_orders": 102,
+            "total_orders": 155,
+            "ontime_orders": 89,
+            "late_orders": 13,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 138768.37,
+            "total_battery_used": 3712.48,
+            "efficiency_raw": 37.38,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 6,
+            "RUNNER": 5,
+            "HEAVY": 0,
+            "total_cost": 1030,
+            "budget": 1050,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 15.62,
+          "cpu_total_ms": 421.88,
+          "avg_tick_ms": 1.827,
+          "max_tick_ms": 4.326,
+          "errors_sample": [],
+          "wall_s": 0.49
+        }
+      },
+      "errors": {},
+      "aggregate_stress": {
+        "final_score": 608.86,
+        "avg_score": 621.01,
+        "min_score": 580.5,
+        "n": 5,
+        "total_score": 3105.06,
+        "total_crashes": 0,
+        "total_nfz": 0,
+        "total_invalid": 0
+      }
+    },
+    {
+      "bot": "check2_bot_1.py",
+      "bot_path": "check2/check2_bot_1.py",
+      "file": "check2_bot_1",
+      "security_ok": true,
+      "security_errors": [],
+      "results": {
+        "check2_budget_cut": {
+          "set": "stress",
+          "scenario_id": "check2_budget_cut",
+          "scenario_name": "Check2 Budget Cut",
+          "score": 585.7,
+          "components": {
+            "delivery_value": 238.34,
+            "ontime_sla": 123.51,
+            "energy_efficiency": 89.77,
+            "fleet_safety": 125.0,
+            "early_bonus": 9.08
+          },
+          "stats": {
+            "delivered_orders": 77,
+            "total_orders": 145,
+            "ontime_orders": 68,
+            "late_orders": 9,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 0,
+            "recon_total": 0,
+            "useful_work": 102670.03,
+            "total_battery_used": 3046.02,
+            "efficiency_raw": 33.71,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 3,
+            "RUNNER": 3,
+            "HEAVY": 1,
+            "total_cost": 720,
+            "budget": 750,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 281.25,
+          "avg_tick_ms": 1.157,
+          "max_tick_ms": 2.882,
+          "errors_sample": [],
+          "wall_s": 0.31
+        },
+        "check2_extra_nfz": {
+          "set": "stress",
+          "scenario_id": "check2_extra_nfz",
+          "scenario_name": "Check2 Extra NFZ",
+          "score": 563.26,
+          "components": {
+            "delivery_value": 221.73,
+            "ontime_sla": 111.84,
+            "energy_efficiency": 95.38,
+            "fleet_safety": 125.0,
+            "early_bonus": 9.31
+          },
+          "stats": {
+            "delivered_orders": 73,
+            "total_orders": 145,
+            "ontime_orders": 62,
+            "late_orders": 11,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 157046.01,
+            "total_battery_used": 4097.05,
+            "efficiency_raw": 38.33,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 4,
+            "RUNNER": 4,
+            "HEAVY": 2,
+            "total_cost": 1060,
+            "budget": 1100,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 875.0,
+          "avg_tick_ms": 3.557,
+          "max_tick_ms": 16.623,
+          "errors_sample": [],
+          "wall_s": 0.9
+        },
+        "check2_extra_storm": {
+          "set": "stress",
+          "scenario_id": "check2_extra_storm",
+          "scenario_name": "Check2 Extra Storm",
+          "score": 633.95,
+          "components": {
+            "delivery_value": 265.05,
+            "ontime_sla": 137.03,
+            "energy_efficiency": 91.94,
+            "fleet_safety": 125.0,
+            "early_bonus": 14.93
+          },
+          "stats": {
+            "delivered_orders": 103,
+            "total_orders": 160,
+            "ontime_orders": 90,
+            "late_orders": 13,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 128956.6,
+            "total_battery_used": 3641.05,
+            "efficiency_raw": 35.42,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 4,
+            "HEAVY": 1,
+            "total_cost": 990,
+            "budget": 1000,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 656.25,
+          "avg_tick_ms": 2.634,
+          "max_tick_ms": 10.839,
+          "errors_sample": [],
+          "wall_s": 0.68
+        },
+        "check2_heavier_orders": {
+          "set": "stress",
+          "scenario_id": "check2_heavier_orders",
+          "scenario_name": "Check2 Heavier Orders",
+          "score": 621.16,
+          "components": {
+            "delivery_value": 257.75,
+            "ontime_sla": 129.65,
+            "energy_efficiency": 94.51,
+            "fleet_safety": 125.0,
+            "early_bonus": 14.25
+          },
+          "stats": {
+            "delivered_orders": 101,
+            "total_orders": 160,
+            "ontime_orders": 85,
+            "late_orders": 16,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 133868.97,
+            "total_battery_used": 3563.19,
+            "efficiency_raw": 37.57,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 4,
+            "HEAVY": 1,
+            "total_cost": 990,
+            "budget": 1000,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 500.0,
+          "avg_tick_ms": 2.15,
+          "max_tick_ms": 7.908,
+          "errors_sample": [],
+          "wall_s": 0.56
+        },
+        "check2_one_pad": {
+          "set": "stress",
+          "scenario_id": "check2_one_pad",
+          "scenario_name": "Check2 One Pad Per Hub",
+          "score": 627.78,
+          "components": {
+            "delivery_value": 260.99,
+            "ontime_sla": 136.79,
+            "energy_efficiency": 91.18,
+            "fleet_safety": 125.0,
+            "early_bonus": 13.82
+          },
+          "stats": {
+            "delivered_orders": 100,
+            "total_orders": 155,
+            "ontime_orders": 88,
+            "late_orders": 12,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 132199.29,
+            "total_battery_used": 3797.94,
+            "efficiency_raw": 34.81,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 4,
+            "RUNNER": 5,
+            "HEAVY": 1,
+            "total_cost": 1020,
+            "budget": 1050,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 546.88,
+          "avg_tick_ms": 2.575,
+          "max_tick_ms": 7.124,
+          "errors_sample": [],
+          "wall_s": 0.67
+        }
+      },
+      "errors": {},
+      "aggregate_stress": {
+        "final_score": 593.44,
+        "avg_score": 606.37,
+        "min_score": 563.26,
+        "n": 5,
+        "total_score": 3031.85,
+        "total_crashes": 0,
+        "total_nfz": 0,
+        "total_invalid": 0
+      }
+    },
+    {
+      "bot": "check2_bot_2.py",
+      "bot_path": "check2/check2_bot_2.py",
+      "file": "check2_bot_2",
+      "security_ok": true,
+      "security_errors": [],
+      "results": {
+        "check2_budget_cut": {
+          "set": "stress",
+          "scenario_id": "check2_budget_cut",
+          "scenario_name": "Check2 Budget Cut",
+          "score": 587.11,
+          "components": {
+            "delivery_value": 235.03,
+            "ontime_sla": 124.53,
+            "energy_efficiency": 91.45,
+            "fleet_safety": 125.0,
+            "early_bonus": 11.1
+          },
+          "stats": {
+            "delivered_orders": 76,
+            "total_orders": 145,
+            "ontime_orders": 69,
+            "late_orders": 7,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 0,
+            "recon_total": 0,
+            "useful_work": 106632.16,
+            "total_battery_used": 3044.37,
+            "efficiency_raw": 35.03,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 3,
+            "RUNNER": 3,
+            "HEAVY": 1,
+            "total_cost": 720,
+            "budget": 750,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 328.12,
+          "avg_tick_ms": 1.295,
+          "max_tick_ms": 3.692,
+          "errors_sample": [],
+          "wall_s": 0.35
+        },
+        "check2_extra_nfz": {
+          "set": "stress",
+          "scenario_id": "check2_extra_nfz",
+          "scenario_name": "Check2 Extra NFZ",
+          "score": 571.62,
+          "components": {
+            "delivery_value": 225.21,
+            "ontime_sla": 116.2,
+            "energy_efficiency": 94.87,
+            "fleet_safety": 125.0,
+            "early_bonus": 10.34
+          },
+          "stats": {
+            "delivered_orders": 72,
+            "total_orders": 145,
+            "ontime_orders": 65,
+            "late_orders": 7,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 159798.92,
+            "total_battery_used": 4218.02,
+            "efficiency_raw": 37.88,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 4,
+            "RUNNER": 4,
+            "HEAVY": 2,
+            "total_cost": 1060,
+            "budget": 1100,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 859.38,
+          "avg_tick_ms": 3.675,
+          "max_tick_ms": 16.724,
+          "errors_sample": [],
+          "wall_s": 0.93
+        },
+        "check2_extra_storm": {
+          "set": "stress",
+          "scenario_id": "check2_extra_storm",
+          "scenario_name": "Check2 Extra Storm",
+          "score": 648.19,
+          "components": {
+            "delivery_value": 275.2,
+            "ontime_sla": 139.71,
+            "energy_efficiency": 92.56,
+            "fleet_safety": 125.0,
+            "early_bonus": 15.72
+          },
+          "stats": {
+            "delivered_orders": 109,
+            "total_orders": 160,
+            "ontime_orders": 91,
+            "late_orders": 18,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 133255.94,
+            "total_battery_used": 3708.61,
+            "efficiency_raw": 35.93,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 4,
+            "HEAVY": 1,
+            "total_cost": 990,
+            "budget": 1000,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 593.75,
+          "avg_tick_ms": 2.421,
+          "max_tick_ms": 9.796,
+          "errors_sample": [],
+          "wall_s": 0.63
+        },
+        "check2_heavier_orders": {
+          "set": "stress",
+          "scenario_id": "check2_heavier_orders",
+          "scenario_name": "Check2 Heavier Orders",
+          "score": 598.01,
+          "components": {
+            "delivery_value": 245.36,
+            "ontime_sla": 122.43,
+            "energy_efficiency": 92.11,
+            "fleet_safety": 125.0,
+            "early_bonus": 13.11
+          },
+          "stats": {
+            "delivered_orders": 99,
+            "total_orders": 160,
+            "ontime_orders": 82,
+            "late_orders": 17,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 128429.69,
+            "total_battery_used": 3611.89,
+            "efficiency_raw": 35.56,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 4,
+            "HEAVY": 1,
+            "total_cost": 990,
+            "budget": 1000,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 421.88,
+          "avg_tick_ms": 1.99,
+          "max_tick_ms": 7.64,
+          "errors_sample": [],
+          "wall_s": 0.52
+        },
+        "check2_one_pad": {
+          "set": "stress",
+          "scenario_id": "check2_one_pad",
+          "scenario_name": "Check2 One Pad Per Hub",
+          "score": 615.19,
+          "components": {
+            "delivery_value": 251.2,
+            "ontime_sla": 131.84,
+            "energy_efficiency": 92.24,
+            "fleet_safety": 125.0,
+            "early_bonus": 14.91
+          },
+          "stats": {
+            "delivered_orders": 97,
+            "total_orders": 155,
+            "ontime_orders": 86,
+            "late_orders": 11,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 131750.25,
+            "total_battery_used": 3694.02,
+            "efficiency_raw": 35.67,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 4,
+            "RUNNER": 5,
+            "HEAVY": 1,
+            "total_cost": 1020,
+            "budget": 1050,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 546.88,
+          "avg_tick_ms": 2.333,
+          "max_tick_ms": 6.152,
+          "errors_sample": [],
+          "wall_s": 0.61
+        }
+      },
+      "errors": {},
+      "aggregate_stress": {
+        "final_score": 594.3,
+        "avg_score": 604.02,
+        "min_score": 571.62,
+        "n": 5,
+        "total_score": 3020.12,
+        "total_crashes": 0,
+        "total_nfz": 0,
+        "total_invalid": 0
+      }
+    },
+    {
+      "bot": "check2_bot_3.py",
+      "bot_path": "check2/check2_bot_3.py",
+      "file": "check2_bot_3",
+      "security_ok": true,
+      "security_errors": [],
+      "results": {
+        "check2_budget_cut": {
+          "set": "stress",
+          "scenario_id": "check2_budget_cut",
+          "scenario_name": "Check2 Budget Cut",
+          "score": 588.03,
+          "components": {
+            "delivery_value": 238.52,
+            "ontime_sla": 124.73,
+            "energy_efficiency": 90.28,
+            "fleet_safety": 125.0,
+            "early_bonus": 9.5
+          },
+          "stats": {
+            "delivered_orders": 77,
+            "total_orders": 145,
+            "ontime_orders": 70,
+            "late_orders": 7,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 0,
+            "recon_total": 0,
+            "useful_work": 102985.12,
+            "total_battery_used": 3019.97,
+            "efficiency_raw": 34.1,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 3,
+            "RUNNER": 3,
+            "HEAVY": 1,
+            "total_cost": 720,
+            "budget": 750,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 281.25,
+          "avg_tick_ms": 1.134,
+          "max_tick_ms": 2.794,
+          "errors_sample": [],
+          "wall_s": 0.31
+        },
+        "check2_extra_nfz": {
+          "set": "stress",
+          "scenario_id": "check2_extra_nfz",
+          "scenario_name": "Check2 Extra NFZ",
+          "score": 552.13,
+          "components": {
+            "delivery_value": 216.03,
+            "ontime_sla": 109.61,
+            "energy_efficiency": 91.31,
+            "fleet_safety": 125.0,
+            "early_bonus": 10.18
+          },
+          "stats": {
+            "delivered_orders": 71,
+            "total_orders": 145,
+            "ontime_orders": 61,
+            "late_orders": 10,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 153456.67,
+            "total_battery_used": 4395.18,
+            "efficiency_raw": 34.91,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 4,
+            "RUNNER": 4,
+            "HEAVY": 2,
+            "total_cost": 1060,
+            "budget": 1100,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 937.5,
+          "avg_tick_ms": 4.06,
+          "max_tick_ms": 20.773,
+          "errors_sample": [],
+          "wall_s": 1.03
+        },
+        "check2_extra_storm": {
+          "set": "stress",
+          "scenario_id": "check2_extra_storm",
+          "scenario_name": "Check2 Extra Storm",
+          "score": 623.7,
+          "components": {
+            "delivery_value": 261.43,
+            "ontime_sla": 130.84,
+            "energy_efficiency": 92.83,
+            "fleet_safety": 125.0,
+            "early_bonus": 13.6
+          },
+          "stats": {
+            "delivered_orders": 107,
+            "total_orders": 160,
+            "ontime_orders": 87,
+            "late_orders": 20,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 134214.59,
+            "total_battery_used": 3712.44,
+            "efficiency_raw": 36.15,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 4,
+            "HEAVY": 1,
+            "total_cost": 990,
+            "budget": 1000,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 593.75,
+          "avg_tick_ms": 2.538,
+          "max_tick_ms": 8.352,
+          "errors_sample": [],
+          "wall_s": 0.65
+        },
+        "check2_heavier_orders": {
+          "set": "stress",
+          "scenario_id": "check2_heavier_orders",
+          "scenario_name": "Check2 Heavier Orders",
+          "score": 620.76,
+          "components": {
+            "delivery_value": 258.1,
+            "ontime_sla": 128.99,
+            "energy_efficiency": 94.72,
+            "fleet_safety": 125.0,
+            "early_bonus": 13.95
+          },
+          "stats": {
+            "delivered_orders": 104,
+            "total_orders": 160,
+            "ontime_orders": 86,
+            "late_orders": 18,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 134685.51,
+            "total_battery_used": 3567.25,
+            "efficiency_raw": 37.76,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 4,
+            "HEAVY": 1,
+            "total_cost": 990,
+            "budget": 1000,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 468.75,
+          "avg_tick_ms": 2.168,
+          "max_tick_ms": 8.612,
+          "errors_sample": [],
+          "wall_s": 0.57
+        },
+        "check2_one_pad": {
+          "set": "stress",
+          "scenario_id": "check2_one_pad",
+          "scenario_name": "Check2 One Pad Per Hub",
+          "score": 624.39,
+          "components": {
+            "delivery_value": 258.42,
+            "ontime_sla": 132.62,
+            "energy_efficiency": 92.83,
+            "fleet_safety": 125.0,
+            "early_bonus": 15.52
+          },
+          "stats": {
+            "delivered_orders": 101,
+            "total_orders": 155,
+            "ontime_orders": 87,
+            "late_orders": 14,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 136674.4,
+            "total_battery_used": 3780.79,
+            "efficiency_raw": 36.15,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 4,
+            "RUNNER": 5,
+            "HEAVY": 1,
+            "total_cost": 1020,
+            "budget": 1050,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 609.38,
+          "avg_tick_ms": 2.514,
+          "max_tick_ms": 5.619,
+          "errors_sample": [],
+          "wall_s": 0.65
+        }
+      },
+      "errors": {},
+      "aggregate_stress": {
+        "final_score": 586.9,
+        "avg_score": 601.8,
+        "min_score": 552.13,
+        "n": 5,
+        "total_score": 3009.01,
+        "total_crashes": 0,
+        "total_nfz": 0,
+        "total_invalid": 0
+      }
+    },
+    {
+      "bot": "stormbot_a.py",
+      "bot_path": "check2/new_bots/stormbot_a.py",
+      "file": "stormbot_a",
+      "security_ok": true,
+      "security_errors": [],
+      "results": {
+        "check2_budget_cut": {
+          "set": "stress",
+          "scenario_id": "check2_budget_cut",
+          "scenario_name": "Check2 Budget Cut",
+          "score": 583.61,
+          "components": {
+            "delivery_value": 236.49,
+            "ontime_sla": 124.4,
+            "energy_efficiency": 87.34,
+            "fleet_safety": 125.0,
+            "early_bonus": 10.38
+          },
+          "stats": {
+            "delivered_orders": 74,
+            "total_orders": 145,
+            "ontime_orders": 67,
+            "late_orders": 7,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 0,
+            "recon_total": 0,
+            "useful_work": 100385.44,
+            "total_battery_used": 3148.28,
+            "efficiency_raw": 31.89,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 3,
+            "RUNNER": 3,
+            "HEAVY": 1,
+            "total_cost": 720,
+            "budget": 750,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 15.62,
+          "cpu_total_ms": 343.75,
+          "avg_tick_ms": 1.349,
+          "max_tick_ms": 3.4,
+          "errors_sample": [],
+          "wall_s": 0.36
+        },
+        "check2_extra_nfz": {
+          "set": "stress",
+          "scenario_id": "check2_extra_nfz",
+          "scenario_name": "Check2 Extra NFZ",
+          "score": 565.67,
+          "components": {
+            "delivery_value": 222.54,
+            "ontime_sla": 114.3,
+            "energy_efficiency": 94.42,
+            "fleet_safety": 125.0,
+            "early_bonus": 9.41
+          },
+          "stats": {
+            "delivered_orders": 71,
+            "total_orders": 145,
+            "ontime_orders": 60,
+            "late_orders": 11,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 155885.91,
+            "total_battery_used": 4157.16,
+            "efficiency_raw": 37.5,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 4,
+            "RUNNER": 4,
+            "HEAVY": 2,
+            "total_cost": 1060,
+            "budget": 1100,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 15.62,
+          "cpu_total_ms": 796.88,
+          "avg_tick_ms": 3.356,
+          "max_tick_ms": 19.81,
+          "errors_sample": [],
+          "wall_s": 0.85
+        },
+        "check2_extra_storm": {
+          "set": "stress",
+          "scenario_id": "check2_extra_storm",
+          "scenario_name": "Check2 Extra Storm",
+          "score": 637.7,
+          "components": {
+            "delivery_value": 265.91,
+            "ontime_sla": 137.47,
+            "energy_efficiency": 94.04,
+            "fleet_safety": 125.0,
+            "early_bonus": 15.28
+          },
+          "stats": {
+            "delivered_orders": 106,
+            "total_orders": 160,
+            "ontime_orders": 92,
+            "late_orders": 14,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 133927.73,
+            "total_battery_used": 3602.91,
+            "efficiency_raw": 37.17,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 4,
+            "HEAVY": 1,
+            "total_cost": 990,
+            "budget": 1000,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 15.62,
+          "cpu_total_ms": 593.75,
+          "avg_tick_ms": 2.885,
+          "max_tick_ms": 18.931,
+          "errors_sample": [],
+          "wall_s": 0.74
+        },
+        "check2_heavier_orders": {
+          "set": "stress",
+          "scenario_id": "check2_heavier_orders",
+          "scenario_name": "Check2 Heavier Orders",
+          "score": 616.63,
+          "components": {
+            "delivery_value": 256.5,
+            "ontime_sla": 127.23,
+            "energy_efficiency": 93.94,
+            "fleet_safety": 125.0,
+            "early_bonus": 13.96
+          },
+          "stats": {
+            "delivered_orders": 101,
+            "total_orders": 160,
+            "ontime_orders": 82,
+            "late_orders": 19,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 133243.19,
+            "total_battery_used": 3593.12,
+            "efficiency_raw": 37.08,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 4,
+            "HEAVY": 1,
+            "total_cost": 990,
+            "budget": 1000,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 15.62,
+          "cpu_total_ms": 484.38,
+          "avg_tick_ms": 2.109,
+          "max_tick_ms": 7.05,
+          "errors_sample": [],
+          "wall_s": 0.55
+        },
+        "check2_one_pad": {
+          "set": "stress",
+          "scenario_id": "check2_one_pad",
+          "scenario_name": "Check2 One Pad Per Hub",
+          "score": 602.84,
+          "components": {
+            "delivery_value": 247.79,
+            "ontime_sla": 126.25,
+            "energy_efficiency": 89.64,
+            "fleet_safety": 125.0,
+            "early_bonus": 14.16
+          },
+          "stats": {
+            "delivered_orders": 96,
+            "total_orders": 155,
+            "ontime_orders": 82,
+            "late_orders": 14,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 125900.29,
+            "total_battery_used": 3746.36,
+            "efficiency_raw": 33.61,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 4,
+            "RUNNER": 5,
+            "HEAVY": 1,
+            "total_cost": 1020,
+            "budget": 1050,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 15.62,
+          "cpu_total_ms": 640.62,
+          "avg_tick_ms": 2.822,
+          "max_tick_ms": 6.117,
+          "errors_sample": [],
+          "wall_s": 0.72
+        }
+      },
+      "errors": {},
+      "aggregate_stress": {
+        "final_score": 590.6,
+        "avg_score": 601.29,
+        "min_score": 565.67,
+        "n": 5,
+        "total_score": 3006.45,
+        "total_crashes": 0,
+        "total_nfz": 0,
+        "total_invalid": 0
+      }
+    },
+    {
+      "bot": "stormbot_b.py",
+      "bot_path": "check2/new_bots/stormbot_b.py",
+      "file": "stormbot_b",
+      "security_ok": true,
+      "security_errors": [],
+      "results": {
+        "check2_budget_cut": {
+          "set": "stress",
+          "scenario_id": "check2_budget_cut",
+          "scenario_name": "Check2 Budget Cut",
+          "score": 606.39,
+          "components": {
+            "delivery_value": 246.25,
+            "ontime_sla": 131.47,
+            "energy_efficiency": 93.09,
+            "fleet_safety": 125.0,
+            "early_bonus": 10.58
+          },
+          "stats": {
+            "delivered_orders": 77,
+            "total_orders": 145,
+            "ontime_orders": 73,
+            "late_orders": 4,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 0,
+            "recon_total": 0,
+            "useful_work": 109353.13,
+            "total_battery_used": 3007.14,
+            "efficiency_raw": 36.36,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 3,
+            "RUNNER": 3,
+            "HEAVY": 1,
+            "total_cost": 720,
+            "budget": 750,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 312.5,
+          "avg_tick_ms": 1.193,
+          "max_tick_ms": 3.501,
+          "errors_sample": [],
+          "wall_s": 0.32
+        },
+        "check2_extra_nfz": {
+          "set": "stress",
+          "scenario_id": "check2_extra_nfz",
+          "scenario_name": "Check2 Extra NFZ",
+          "score": 574.47,
+          "components": {
+            "delivery_value": 228.4,
+            "ontime_sla": 118.22,
+            "energy_efficiency": 92.06,
+            "fleet_safety": 125.0,
+            "early_bonus": 10.79
+          },
+          "stats": {
+            "delivered_orders": 73,
+            "total_orders": 145,
+            "ontime_orders": 63,
+            "late_orders": 10,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 156336.07,
+            "total_battery_used": 4401.09,
+            "efficiency_raw": 35.52,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 4,
+            "RUNNER": 4,
+            "HEAVY": 2,
+            "total_cost": 1060,
+            "budget": 1100,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 937.5,
+          "avg_tick_ms": 3.841,
+          "max_tick_ms": 22.701,
+          "errors_sample": [],
+          "wall_s": 0.97
+        },
+        "check2_extra_storm": {
+          "set": "stress",
+          "scenario_id": "check2_extra_storm",
+          "scenario_name": "Check2 Extra Storm",
+          "score": 645.45,
+          "components": {
+            "delivery_value": 271.36,
+            "ontime_sla": 141.5,
+            "energy_efficiency": 92.3,
+            "fleet_safety": 125.0,
+            "early_bonus": 15.29
+          },
+          "stats": {
+            "delivered_orders": 106,
+            "total_orders": 160,
+            "ontime_orders": 92,
+            "late_orders": 14,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 127340.85,
+            "total_battery_used": 3565.13,
+            "efficiency_raw": 35.72,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 4,
+            "HEAVY": 1,
+            "total_cost": 990,
+            "budget": 1000,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 625.0,
+          "avg_tick_ms": 2.541,
+          "max_tick_ms": 8.292,
+          "errors_sample": [],
+          "wall_s": 0.66
+        },
+        "check2_heavier_orders": {
+          "set": "stress",
+          "scenario_id": "check2_heavier_orders",
+          "scenario_name": "Check2 Heavier Orders",
+          "score": 623.13,
+          "components": {
+            "delivery_value": 257.4,
+            "ontime_sla": 132.74,
+            "energy_efficiency": 93.84,
+            "fleet_safety": 125.0,
+            "early_bonus": 14.15
+          },
+          "stats": {
+            "delivered_orders": 101,
+            "total_orders": 160,
+            "ontime_orders": 88,
+            "late_orders": 13,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 132815.08,
+            "total_battery_used": 3589.89,
+            "efficiency_raw": 37.0,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 4,
+            "HEAVY": 1,
+            "total_cost": 990,
+            "budget": 1000,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 484.38,
+          "avg_tick_ms": 1.963,
+          "max_tick_ms": 6.52,
+          "errors_sample": [],
+          "wall_s": 0.51
+        },
+        "check2_one_pad": {
+          "set": "stress",
+          "scenario_id": "check2_one_pad",
+          "scenario_name": "Check2 One Pad Per Hub",
+          "score": 612.78,
+          "components": {
+            "delivery_value": 250.03,
+            "ontime_sla": 133.54,
+            "energy_efficiency": 89.24,
+            "fleet_safety": 125.0,
+            "early_bonus": 14.97
+          },
+          "stats": {
+            "delivered_orders": 91,
+            "total_orders": 155,
+            "ontime_orders": 85,
+            "late_orders": 6,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 121307.2,
+            "total_battery_used": 3643.19,
+            "efficiency_raw": 33.3,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 4,
+            "RUNNER": 5,
+            "HEAVY": 1,
+            "total_cost": 1020,
+            "budget": 1050,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 687.5,
+          "avg_tick_ms": 2.749,
+          "max_tick_ms": 5.576,
+          "errors_sample": [],
+          "wall_s": 0.71
+        }
+      },
+      "errors": {},
+      "aggregate_stress": {
+        "final_score": 601.05,
+        "avg_score": 612.44,
+        "min_score": 574.47,
+        "n": 5,
+        "total_score": 3062.22,
+        "total_crashes": 0,
+        "total_nfz": 0,
+        "total_invalid": 0
+      }
+    },
+    {
+      "bot": "stormbot_c.py",
+      "bot_path": "check2/new_bots/stormbot_c.py",
+      "file": "stormbot_c",
+      "security_ok": true,
+      "security_errors": [],
+      "results": {
+        "check2_budget_cut": {
+          "set": "stress",
+          "scenario_id": "check2_budget_cut",
+          "scenario_name": "Check2 Budget Cut",
+          "score": 592.96,
+          "components": {
+            "delivery_value": 240.92,
+            "ontime_sla": 126.98,
+            "energy_efficiency": 90.14,
+            "fleet_safety": 125.0,
+            "early_bonus": 9.92
+          },
+          "stats": {
+            "delivered_orders": 76,
+            "total_orders": 145,
+            "ontime_orders": 68,
+            "late_orders": 8,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 0,
+            "recon_total": 0,
+            "useful_work": 101492.67,
+            "total_battery_used": 2985.76,
+            "efficiency_raw": 33.99,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 3,
+            "RUNNER": 3,
+            "HEAVY": 1,
+            "total_cost": 720,
+            "budget": 750,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 281.25,
+          "avg_tick_ms": 1.216,
+          "max_tick_ms": 3.374,
+          "errors_sample": [],
+          "wall_s": 0.33
+        },
+        "check2_extra_nfz": {
+          "set": "stress",
+          "scenario_id": "check2_extra_nfz",
+          "scenario_name": "Check2 Extra NFZ",
+          "score": 569.78,
+          "components": {
+            "delivery_value": 222.81,
+            "ontime_sla": 116.24,
+            "energy_efficiency": 95.3,
+            "fleet_safety": 125.0,
+            "early_bonus": 10.43
+          },
+          "stats": {
+            "delivered_orders": 72,
+            "total_orders": 145,
+            "ontime_orders": 63,
+            "late_orders": 9,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 159975.71,
+            "total_battery_used": 4180.5,
+            "efficiency_raw": 38.27,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 4,
+            "RUNNER": 4,
+            "HEAVY": 2,
+            "total_cost": 1060,
+            "budget": 1100,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 781.25,
+          "avg_tick_ms": 3.24,
+          "max_tick_ms": 18.926,
+          "errors_sample": [],
+          "wall_s": 0.82
+        },
+        "check2_extra_storm": {
+          "set": "stress",
+          "scenario_id": "check2_extra_storm",
+          "scenario_name": "Check2 Extra Storm",
+          "score": 630.18,
+          "components": {
+            "delivery_value": 264.53,
+            "ontime_sla": 134.86,
+            "energy_efficiency": 91.18,
+            "fleet_safety": 125.0,
+            "early_bonus": 14.61
+          },
+          "stats": {
+            "delivered_orders": 105,
+            "total_orders": 160,
+            "ontime_orders": 87,
+            "late_orders": 18,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 127325.34,
+            "total_battery_used": 3658.12,
+            "efficiency_raw": 34.81,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 4,
+            "HEAVY": 1,
+            "total_cost": 990,
+            "budget": 1000,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 578.12,
+          "avg_tick_ms": 2.362,
+          "max_tick_ms": 10.221,
+          "errors_sample": [],
+          "wall_s": 0.61
+        },
+        "check2_heavier_orders": {
+          "set": "stress",
+          "scenario_id": "check2_heavier_orders",
+          "scenario_name": "Check2 Heavier Orders",
+          "score": 620.61,
+          "components": {
+            "delivery_value": 257.58,
+            "ontime_sla": 128.96,
+            "energy_efficiency": 94.82,
+            "fleet_safety": 125.0,
+            "early_bonus": 14.25
+          },
+          "stats": {
+            "delivered_orders": 102,
+            "total_orders": 160,
+            "ontime_orders": 84,
+            "late_orders": 18,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 134802.88,
+            "total_battery_used": 3561.78,
+            "efficiency_raw": 37.85,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 4,
+            "HEAVY": 1,
+            "total_cost": 990,
+            "budget": 1000,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 484.38,
+          "avg_tick_ms": 1.918,
+          "max_tick_ms": 8.387,
+          "errors_sample": [],
+          "wall_s": 0.5
+        },
+        "check2_one_pad": {
+          "set": "stress",
+          "scenario_id": "check2_one_pad",
+          "scenario_name": "Check2 One Pad Per Hub",
+          "score": 602.74,
+          "components": {
+            "delivery_value": 247.02,
+            "ontime_sla": 125.21,
+            "energy_efficiency": 91.74,
+            "fleet_safety": 125.0,
+            "early_bonus": 13.77
+          },
+          "stats": {
+            "delivered_orders": 99,
+            "total_orders": 155,
+            "ontime_orders": 84,
+            "late_orders": 15,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 134302.98,
+            "total_battery_used": 3809.3,
+            "efficiency_raw": 35.26,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 4,
+            "RUNNER": 5,
+            "HEAVY": 1,
+            "total_cost": 1020,
+            "budget": 1050,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 531.25,
+          "avg_tick_ms": 2.285,
+          "max_tick_ms": 4.297,
+          "errors_sample": [],
+          "wall_s": 0.59
+        }
+      },
+      "errors": {},
+      "aggregate_stress": {
+        "final_score": 593.21,
+        "avg_score": 603.25,
+        "min_score": 569.78,
+        "n": 5,
+        "total_score": 3016.27,
+        "total_crashes": 0,
+        "total_nfz": 0,
+        "total_invalid": 0
+      }
+    },
+    {
+      "bot": "stormbot_d.py",
+      "bot_path": "check2/new_bots/stormbot_d.py",
+      "file": "stormbot_d",
+      "security_ok": true,
+      "security_errors": [],
+      "results": {
+        "check2_budget_cut": {
+          "set": "stress",
+          "scenario_id": "check2_budget_cut",
+          "scenario_name": "Check2 Budget Cut",
+          "score": 606.91,
+          "components": {
+            "delivery_value": 246.26,
+            "ontime_sla": 132.78,
+            "energy_efficiency": 91.92,
+            "fleet_safety": 125.0,
+            "early_bonus": 10.95
+          },
+          "stats": {
+            "delivered_orders": 78,
+            "total_orders": 145,
+            "ontime_orders": 72,
+            "late_orders": 6,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 0,
+            "recon_total": 0,
+            "useful_work": 105828.05,
+            "total_battery_used": 2988.81,
+            "efficiency_raw": 35.41,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 3,
+            "RUNNER": 3,
+            "HEAVY": 1,
+            "total_cost": 720,
+            "budget": 750,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 265.62,
+          "avg_tick_ms": 1.04,
+          "max_tick_ms": 2.464,
+          "errors_sample": [],
+          "wall_s": 0.28
+        },
+        "check2_extra_nfz": {
+          "set": "stress",
+          "scenario_id": "check2_extra_nfz",
+          "scenario_name": "Check2 Extra NFZ",
+          "score": 576.03,
+          "components": {
+            "delivery_value": 226.84,
+            "ontime_sla": 120.54,
+            "energy_efficiency": 93.62,
+            "fleet_safety": 125.0,
+            "early_bonus": 10.03
+          },
+          "stats": {
+            "delivered_orders": 72,
+            "total_orders": 145,
+            "ontime_orders": 66,
+            "late_orders": 6,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 159655.71,
+            "total_battery_used": 4336.94,
+            "efficiency_raw": 36.81,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 4,
+            "RUNNER": 4,
+            "HEAVY": 2,
+            "total_cost": 1060,
+            "budget": 1100,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 796.88,
+          "avg_tick_ms": 3.238,
+          "max_tick_ms": 21.432,
+          "errors_sample": [],
+          "wall_s": 0.82
+        },
+        "check2_extra_storm": {
+          "set": "stress",
+          "scenario_id": "check2_extra_storm",
+          "scenario_name": "Check2 Extra Storm",
+          "score": 628.42,
+          "components": {
+            "delivery_value": 263.81,
+            "ontime_sla": 132.71,
+            "energy_efficiency": 92.4,
+            "fleet_safety": 125.0,
+            "early_bonus": 14.5
+          },
+          "stats": {
+            "delivered_orders": 106,
+            "total_orders": 160,
+            "ontime_orders": 87,
+            "late_orders": 19,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 132780.74,
+            "total_battery_used": 3708.93,
+            "efficiency_raw": 35.8,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 4,
+            "HEAVY": 1,
+            "total_cost": 990,
+            "budget": 1000,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 578.12,
+          "avg_tick_ms": 2.348,
+          "max_tick_ms": 9.119,
+          "errors_sample": [],
+          "wall_s": 0.61
+        },
+        "check2_heavier_orders": {
+          "set": "stress",
+          "scenario_id": "check2_heavier_orders",
+          "scenario_name": "Check2 Heavier Orders",
+          "score": 621.05,
+          "components": {
+            "delivery_value": 258.63,
+            "ontime_sla": 129.23,
+            "energy_efficiency": 94.3,
+            "fleet_safety": 125.0,
+            "early_bonus": 13.89
+          },
+          "stats": {
+            "delivered_orders": 102,
+            "total_orders": 160,
+            "ontime_orders": 84,
+            "late_orders": 18,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 131855.53,
+            "total_battery_used": 3525.83,
+            "efficiency_raw": 37.4,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 4,
+            "HEAVY": 1,
+            "total_cost": 990,
+            "budget": 1000,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 437.5,
+          "avg_tick_ms": 1.855,
+          "max_tick_ms": 6.054,
+          "errors_sample": [],
+          "wall_s": 0.48
+        },
+        "check2_one_pad": {
+          "set": "stress",
+          "scenario_id": "check2_one_pad",
+          "scenario_name": "Check2 One Pad Per Hub",
+          "score": 606.78,
+          "components": {
+            "delivery_value": 246.88,
+            "ontime_sla": 131.42,
+            "energy_efficiency": 89.42,
+            "fleet_safety": 125.0,
+            "early_bonus": 14.06
+          },
+          "stats": {
+            "delivered_orders": 93,
+            "total_orders": 155,
+            "ontime_orders": 86,
+            "late_orders": 7,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 123414.58,
+            "total_battery_used": 3691.48,
+            "efficiency_raw": 33.43,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 4,
+            "RUNNER": 5,
+            "HEAVY": 1,
+            "total_cost": 1020,
+            "budget": 1050,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 562.5,
+          "avg_tick_ms": 2.398,
+          "max_tick_ms": 7.064,
+          "errors_sample": [],
+          "wall_s": 0.62
+        }
+      },
+      "errors": {},
+      "aggregate_stress": {
+        "final_score": 598.3,
+        "avg_score": 607.84,
+        "min_score": 576.03,
+        "n": 5,
+        "total_score": 3039.19,
+        "total_crashes": 0,
+        "total_nfz": 0,
+        "total_invalid": 0
+      }
+    },
+    {
+      "bot": "stormbot_e.py",
+      "bot_path": "check2/new_bots/stormbot_e.py",
+      "file": "stormbot_e",
+      "security_ok": true,
+      "security_errors": [],
+      "results": {
+        "check2_budget_cut": {
+          "set": "stress",
+          "scenario_id": "check2_budget_cut",
+          "scenario_name": "Check2 Budget Cut",
+          "score": 582.03,
+          "components": {
+            "delivery_value": 229.78,
+            "ontime_sla": 124.62,
+            "energy_efficiency": 90.98,
+            "fleet_safety": 125.0,
+            "early_bonus": 11.65
+          },
+          "stats": {
+            "delivered_orders": 73,
+            "total_orders": 145,
+            "ontime_orders": 70,
+            "late_orders": 3,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 0,
+            "recon_total": 0,
+            "useful_work": 100302.72,
+            "total_battery_used": 2894.59,
+            "efficiency_raw": 34.65,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 3,
+            "RUNNER": 3,
+            "HEAVY": 1,
+            "total_cost": 720,
+            "budget": 750,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 281.25,
+          "avg_tick_ms": 1.075,
+          "max_tick_ms": 3.06,
+          "errors_sample": [],
+          "wall_s": 0.29
+        },
+        "check2_extra_nfz": {
+          "set": "stress",
+          "scenario_id": "check2_extra_nfz",
+          "scenario_name": "Check2 Extra NFZ",
+          "score": 550.29,
+          "components": {
+            "delivery_value": 212.41,
+            "ontime_sla": 110.31,
+            "energy_efficiency": 92.99,
+            "fleet_safety": 125.0,
+            "early_bonus": 9.58
+          },
+          "stats": {
+            "delivered_orders": 70,
+            "total_orders": 145,
+            "ontime_orders": 61,
+            "late_orders": 9,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 149443.5,
+            "total_battery_used": 4118.41,
+            "efficiency_raw": 36.29,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 4,
+            "RUNNER": 4,
+            "HEAVY": 2,
+            "total_cost": 1060,
+            "budget": 1100,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 781.25,
+          "avg_tick_ms": 3.206,
+          "max_tick_ms": 15.779,
+          "errors_sample": [],
+          "wall_s": 0.81
+        },
+        "check2_extra_storm": {
+          "set": "stress",
+          "scenario_id": "check2_extra_storm",
+          "scenario_name": "Check2 Extra Storm",
+          "score": 641.29,
+          "components": {
+            "delivery_value": 268.51,
+            "ontime_sla": 141.2,
+            "energy_efficiency": 91.8,
+            "fleet_safety": 125.0,
+            "early_bonus": 14.78
+          },
+          "stats": {
+            "delivered_orders": 104,
+            "total_orders": 160,
+            "ontime_orders": 93,
+            "late_orders": 11,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 125533.3,
+            "total_battery_used": 3555.13,
+            "efficiency_raw": 35.31,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 4,
+            "HEAVY": 1,
+            "total_cost": 990,
+            "budget": 1000,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 578.12,
+          "avg_tick_ms": 2.351,
+          "max_tick_ms": 11.147,
+          "errors_sample": [],
+          "wall_s": 0.61
+        },
+        "check2_heavier_orders": {
+          "set": "stress",
+          "scenario_id": "check2_heavier_orders",
+          "scenario_name": "Check2 Heavier Orders",
+          "score": 624.93,
+          "components": {
+            "delivery_value": 257.52,
+            "ontime_sla": 133.86,
+            "energy_efficiency": 94.53,
+            "fleet_safety": 125.0,
+            "early_bonus": 14.02
+          },
+          "stats": {
+            "delivered_orders": 101,
+            "total_orders": 160,
+            "ontime_orders": 90,
+            "late_orders": 11,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 131458.12,
+            "total_battery_used": 3497.25,
+            "efficiency_raw": 37.59,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 5,
+            "RUNNER": 4,
+            "HEAVY": 1,
+            "total_cost": 990,
+            "budget": 1000,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 453.12,
+          "avg_tick_ms": 1.913,
+          "max_tick_ms": 6.824,
+          "errors_sample": [],
+          "wall_s": 0.5
+        },
+        "check2_one_pad": {
+          "set": "stress",
+          "scenario_id": "check2_one_pad",
+          "scenario_name": "Check2 One Pad Per Hub",
+          "score": 640.52,
+          "components": {
+            "delivery_value": 264.82,
+            "ontime_sla": 143.59,
+            "energy_efficiency": 91.86,
+            "fleet_safety": 125.0,
+            "early_bonus": 15.25
+          },
+          "stats": {
+            "delivered_orders": 101,
+            "total_orders": 155,
+            "ontime_orders": 95,
+            "late_orders": 6,
+            "crashed_drones": 0,
+            "nfz_violations": 0,
+            "invalid_actions": 0,
+            "recon_scanned": 1,
+            "recon_total": 1,
+            "useful_work": 134082.43,
+            "total_battery_used": 3792.57,
+            "efficiency_raw": 35.35,
+            "coverage_factor": 1.0
+          },
+          "fleet": {
+            "SCOUT": 4,
+            "RUNNER": 5,
+            "HEAVY": 1,
+            "total_cost": 1020,
+            "budget": 1050,
+            "custom_draft": true
+          },
+          "init_cpu_ms": 0.0,
+          "cpu_total_ms": 546.88,
+          "avg_tick_ms": 2.242,
+          "max_tick_ms": 5.489,
+          "errors_sample": [],
+          "wall_s": 0.58
+        }
+      },
+      "errors": {},
+      "aggregate_stress": {
+        "final_score": 590.56,
+        "avg_score": 607.81,
+        "min_score": 550.29,
+        "n": 5,
+        "total_score": 3039.06,
+        "total_crashes": 0,
+        "total_nfz": 0,
+        "total_invalid": 0
+      }
+    }
+  ],
+  "maps": [
+    "stress/check2_budget_cut.json",
+    "stress/check2_extra_nfz.json",
+    "stress/check2_extra_storm.json",
+    "stress/check2_heavier_orders.json",
+    "stress/check2_one_pad.json"
+  ]
+}

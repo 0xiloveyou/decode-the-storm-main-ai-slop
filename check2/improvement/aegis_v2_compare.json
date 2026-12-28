@@ -1,0 +1,129 @@
+{
+  "runs": [
+    {
+      "scenario": "pub_01_valley_ops",
+      "score": 667.25,
+      "delivered": 97,
+      "total": 145,
+      "crashes": 0,
+      "nfz": 0,
+      "invalid": 0,
+      "cpu_ms": 500.0,
+      "max_tick_ms": 5.382
+    },
+    {
+      "scenario": "pub_02_gale_corridor",
+      "score": 622.72,
+      "delivered": 104,
+      "total": 155,
+      "crashes": 0,
+      "nfz": 0,
+      "invalid": 0,
+      "cpu_ms": 843.75,
+      "max_tick_ms": 12.442
+    },
+    {
+      "scenario": "pub_03_cold_chain_surge",
+      "score": 676.07,
+      "delivered": 112,
+      "total": 160,
+      "crashes": 0,
+      "nfz": 0,
+      "invalid": 0,
+      "cpu_ms": 546.88,
+      "max_tick_ms": 6.258
+    },
+    {
+      "scenario": "pub_04_frontier_relay",
+      "score": 590.71,
+      "delivered": 75,
+      "total": 145,
+      "crashes": 0,
+      "nfz": 0,
+      "invalid": 0,
+      "cpu_ms": 656.25,
+      "max_tick_ms": 7.343
+    },
+    {
+      "scenario": "hard_05_perfect_storm",
+      "score": 416.7,
+      "delivered": 69,
+      "total": 187,
+      "crashes": 0,
+      "nfz": 0,
+      "invalid": 0,
+      "cpu_ms": 1125.0,
+      "max_tick_ms": 10.96
+    },
+    {
+      "scenario": "hard_06_edge_cases",
+      "score": 458.21,
+      "delivered": 85,
+      "total": 203,
+      "crashes": 0,
+      "nfz": 0,
+      "invalid": 0,
+      "cpu_ms": 1390.62,
+      "max_tick_ms": 14.096
+    },
+    {
+      "scenario": "hard_07_starved_grid",
+      "score": 420.13,
+      "delivered": 46,
+      "total": 146,
+      "crashes": 0,
+      "nfz": 0,
+      "invalid": 0,
+      "cpu_ms": 562.5,
+      "max_tick_ms": 4.897
+    },
+    {
+      "scenario": "hard_08_storm_wall",
+      "score": 418.26,
+      "delivered": 62,
+      "total": 177,
+      "crashes": 0,
+      "nfz": 0,
+      "invalid": 0,
+      "cpu_ms": 1687.5,
+      "max_tick_ms": 16.921
+    },
+    {
+      "scenario": "hard_09_airspace_maze",
+      "score": 449.03,
+      "delivered": 58,
+      "total": 179,
+      "crashes": 0,
+      "nfz": 0,
+      "invalid": 0,
+      "cpu_ms": 3125.0,
+      "max_tick_ms": 43.439
+    },
+    {
+      "scenario": "hard_10_order_flood",
+      "score": 359.69,
+      "delivered": 56,
+      "total": 226,
+      "crashes": 0,
+      "nfz": 0,
+      "invalid": 0,
+      "cpu_ms": 2593.75,
+      "max_tick_ms": 44.449
+    }
+  ],
+  "public": {
+    "final_score": 624.64,
+    "avg_score": 639.19,
+    "min_score": 590.71
+  },
+  "custom": {
+    "final_score": 402.14,
+    "avg_score": 420.34,
+    "min_score": 359.69
+  },
+  "all": {
+    "final_score": 463.42,
+    "avg_score": 507.88,
+    "min_score": 359.69
+  }
+}

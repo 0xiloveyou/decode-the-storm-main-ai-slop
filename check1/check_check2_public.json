@@ -1,0 +1,52 @@
+{
+  "improved_v3.py": {
+    "exit": 0,
+    "passed": true,
+    "deterministic_maps": 4
+  },
+  "improved_v2.py": {
+    "exit": 0,
+    "passed": true,
+    "deterministic_maps": 4
+  },
+  "check2_bot_1.py": {
+    "exit": 0,
+    "passed": true,
+    "deterministic_maps": 4
+  },
+  "check2_bot_2.py": {
+    "exit": 0,
+    "passed": true,
+    "deterministic_maps": 4
+  },
+  "check2_bot_3.py": {
+    "exit": 0,
+    "passed": true,
+    "deterministic_maps": 4
+  },
+  "stormbot_a.py": {
+    "exit": 0,
+    "passed": true,
+    "deterministic_maps": 4
+  },
+  "stormbot_b.py": {
+    "exit": 0,
+    "passed": true,
+    "deterministic_maps": 4
+  },
+  "stormbot_c.py": {
+    "exit": 0,
+    "passed": true,
+    "deterministic_maps": 4
+  },
+  "stormbot_d.py": {
+    "exit": 0,
+    "passed": true,
+    "deterministic_maps": 4
+  },
+  "stormbot_e.py": {
+    "exit": 0,
+    "passed": true,
+    "deterministic_maps": 4
+  }
+}

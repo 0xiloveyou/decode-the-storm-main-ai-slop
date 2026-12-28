@@ -1,0 +1,33 @@
+﻿Running pre-submission self-check on: C:\Users\LEET\Downloads\decode-the-storm-main\decode-the-storm-main-ai-slop\new version\bot_aegis_v2.py
+[PASS] AST security & import check passed.
+[PASS] SkyFleetController loaded in sandbox successfully.
+
+Checking scenario: pub_01_valley_ops.json
+[PASS] Timing OK (init_cpu: 15.62 ms, total_cpu: 625.00 ms, avg_wall: 2.654 ms, max_wall: 8.411 ms).
+[PASS] 100% deterministic across repeated runs.
+       Fleet: S:5 R:4 H:1 ($990/$1000, draft)
+       Score: 667.25 (1000 base + early bonus) (val=283.4, sla=150.2, eff=92.1, safe=125.0, early=+16.5)
+       Ops: deliv=97/145, recon=0/0, crashes=0, nfz=0, invalid=0
+
+Checking scenario: pub_02_gale_corridor.json
+[PASS] Timing OK (init_cpu: 15.62 ms, total_cpu: 1078.12 ms, avg_wall: 4.544 ms, max_wall: 9.197 ms).
+[PASS] 100% deterministic across repeated runs.
+       Fleet: S:5 R:3 H:2 ($1030/$1050, draft)
+       Score: 622.72 (1000 base + early bonus) (val=259.1, sla=130.8, eff=92.5, safe=125.0, early=+15.3)
+       Ops: deliv=104/155, recon=1/1, crashes=0, nfz=0, invalid=0
+
+Checking scenario: pub_03_cold_chain_surge.json
+[PASS] Timing OK (init_cpu: 15.62 ms, total_cpu: 687.50 ms, avg_wall: 3.244 ms, max_wall: 8.673 ms).
+[PASS] 100% deterministic across repeated runs.
+       Fleet: S:5 R:4 H:1 ($990/$1000, draft)
+       Score: 676.07 (1000 base + early bonus) (val=288.9, sla=150.9, eff=95.5, safe=125.0, early=+15.8)
+       Ops: deliv=112/160, recon=1/1, crashes=0, nfz=0, invalid=0
+
+Checking scenario: pub_04_frontier_relay.json
+[PASS] Timing OK (init_cpu: 0.00 ms, total_cpu: 859.38 ms, avg_wall: 3.414 ms, max_wall: 7.294 ms).
+[PASS] 100% deterministic across repeated runs.
+       Fleet: S:5 R:5 H:1 ($1100/$1100, draft)
+       Score: 590.71 (1000 base + early bonus) (val=230.0, sla=126.2, eff=96.7, safe=125.0, early=+12.8)
+       Ops: deliv=75/145, recon=1/1, crashes=0, nfz=0, invalid=0
+
+[RESULT] All pre-submission checks PASSED.

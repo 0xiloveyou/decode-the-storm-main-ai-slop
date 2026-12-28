@@ -1,0 +1,120 @@
+{
+  "runs": [
+    {
+      "map": "check2_budget_cut",
+      "score": 590.59,
+      "delivered": 80,
+      "total": 145,
+      "crashes": 0,
+      "nfz": 0,
+      "invalid": 0,
+      "cpu_ms": 171.88
+    },
+    {
+      "map": "check2_extra_nfz",
+      "score": 580.5,
+      "delivered": 77,
+      "total": 145,
+      "crashes": 0,
+      "nfz": 0,
+      "invalid": 0,
+      "cpu_ms": 406.25
+    },
+    {
+      "map": "check2_extra_storm",
+      "score": 661.53,
+      "delivered": 111,
+      "total": 160,
+      "crashes": 0,
+      "nfz": 0,
+      "invalid": 0,
+      "cpu_ms": 281.25
+    },
+    {
+      "map": "check2_heavier_orders",
+      "score": 633.64,
+      "delivered": 98,
+      "total": 160,
+      "crashes": 0,
+      "nfz": 0,
+      "invalid": 0,
+      "cpu_ms": 234.38
+    },
+    {
+      "map": "check2_one_pad",
+      "score": 638.8,
+      "delivered": 102,
+      "total": 155,
+      "crashes": 0,
+      "nfz": 0,
+      "invalid": 0,
+      "cpu_ms": 390.62
+    },
+    {
+      "map": "hard_05_perfect_storm",
+      "score": 405.22,
+      "delivered": 64,
+      "total": 187,
+      "crashes": 0,
+      "nfz": 0,
+      "invalid": 0,
+      "cpu_ms": 468.75
+    },
+    {
+      "map": "hard_06_edge_cases",
+      "score": 399.1,
+      "delivered": 62,
+      "total": 203,
+      "crashes": 1,
+      "nfz": 0,
+      "invalid": 0,
+      "cpu_ms": 453.12
+    },
+    {
+      "map": "hard_07_starved_grid",
+      "score": 409.88,
+      "delivered": 43,
+      "total": 146,
+      "crashes": 0,
+      "nfz": 0,
+      "invalid": 0,
+      "cpu_ms": 265.62
+    },
+    {
+      "map": "hard_08_storm_wall",
+      "score": 406.7,
+      "delivered": 53,
+      "total": 177,
+      "crashes": 0,
+      "nfz": 0,
+      "invalid": 0,
+      "cpu_ms": 671.88
+    },
+    {
+      "map": "hard_09_airspace_maze",
+      "score": 386.55,
+      "delivered": 54,
+      "total": 179,
+      "crashes": 0,
+      "nfz": 7,
+      "invalid": 0,
+      "cpu_ms": 1187.5
+    },
+    {
+      "map": "hard_10_order_flood",
+      "score": 310.91,
+      "delivered": 50,
+      "total": 226,
+      "crashes": 0,
+      "nfz": 0,
+      "invalid": 0,
+      "cpu_ms": 671.88
+    }
+  ],
+  "average": 493.04,
+  "worst": 310.91,
+  "aggregate": 438.4,
+  "crashes": 1,
+  "nfz": 7,
+  "invalid": 0
+}

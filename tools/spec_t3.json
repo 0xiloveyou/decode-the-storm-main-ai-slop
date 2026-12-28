@@ -1,0 +1,10 @@
+[
+  {"name": "t3_hy106", "base": "my_bots/bot_aegis.py", "overrides": {"BATCH_GAIN": 0.90, "HYSTERESIS": 1.06}},
+  {"name": "t3_hy107", "base": "my_bots/bot_aegis.py", "overrides": {"BATCH_GAIN": 0.90, "HYSTERESIS": 1.07}},
+  {"name": "t3_hy109", "base": "my_bots/bot_aegis.py", "overrides": {"BATCH_GAIN": 0.90, "HYSTERESIS": 1.09}},
+  {"name": "t3_hy110", "base": "my_bots/bot_aegis.py", "overrides": {"BATCH_GAIN": 0.90, "HYSTERESIS": 1.10}},
+  {"name": "t3_hy108_bg092", "base": "my_bots/bot_aegis.py", "overrides": {"BATCH_GAIN": 0.92, "HYSTERESIS": 1.08}},
+  {"name": "t3_hy108_bg088", "base": "my_bots/bot_aegis.py", "overrides": {"BATCH_GAIN": 0.88, "HYSTERESIS": 1.08}},
+  {"name": "t3_hy108_ek010", "base": "my_bots/bot_aegis.py", "overrides": {"BATCH_GAIN": 0.90, "HYSTERESIS": 1.08, "EARLY_K": 0.10}},
+  {"name": "t3_hy108_mb4", "base": "my_bots/bot_aegis.py", "overrides": {"BATCH_GAIN": 0.90, "HYSTERESIS": 1.08, "MAX_BATCH": 4}}
+]

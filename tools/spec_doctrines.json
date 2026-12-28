@@ -1,0 +1,29 @@
+[
+  {
+    "name": "lancer_v1",
+    "base": "my_bots/bot_aegis.py",
+    "overrides": {
+      "FLEET_W_SCOUT": 1.05, "FLEET_W_RUNNER": 1.20, "FLEET_W_HEAVY": 0.80, "FLEET_DECAY": 0.80,
+      "BATT_MULT": 1.12, "BATT_ADD": 2.0, "BATCH_GAIN": 0.96, "MAX_BATCH": 3,
+      "HYSTERESIS": 1.05, "EARLY_K": 0.14, "RECON_K": 0.40, "RELOC_WAIT": 6
+    }
+  },
+  {
+    "name": "bulwark_v1",
+    "base": "my_bots/bot_aegis.py",
+    "overrides": {
+      "FLEET_W_SCOUT": 1.00, "FLEET_W_RUNNER": 1.05, "FLEET_W_HEAVY": 1.40, "FLEET_DECAY": 0.90,
+      "BATT_MULT": 1.22, "BATT_ADD": 4.0, "BATCH_GAIN": 0.86, "MAX_BATCH": 6, "POOL_LIMIT": 18,
+      "HYSTERESIS": 1.16, "EARLY_K": 0.06, "RECON_K": 0.70, "RELOC_WAIT": 10, "DROP_E": 0.7
+    }
+  },
+  {
+    "name": "bulwark_v2",
+    "base": "my_bots/bot_aegis.py",
+    "overrides": {
+      "FLEET_W_SCOUT": 0.95, "FLEET_W_RUNNER": 1.00, "FLEET_W_HEAVY": 1.35, "FLEET_DECAY": 0.88,
+      "BATT_MULT": 1.20, "BATT_ADD": 3.5, "BATCH_GAIN": 0.88, "MAX_BATCH": 6, "POOL_LIMIT": 18,
+      "HYSTERESIS": 1.14, "EARLY_K": 0.07, "RECON_K": 0.60, "RELOC_WAIT": 10
+    }
+  }
+]

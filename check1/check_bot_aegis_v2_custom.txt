@@ -1,0 +1,72 @@
+﻿Running pre-submission self-check on: C:\Users\LEET\Downloads\decode-the-storm-main\decode-the-storm-main-ai-slop\new version\bot_aegis_v2.py
+[PASS] AST security & import check passed.
+[PASS] SkyFleetController loaded in sandbox successfully.
+
+Checking scenario: hard_05_perfect_storm.json
+[PASS] Timing OK (init_cpu: 15.62 ms, total_cpu: 1406.25 ms, avg_wall: 5.787 ms, max_wall: 12.521 ms).
+[PASS] 100% deterministic across repeated runs.
+       Fleet: S:4 R:3 H:1 ($800/$800, draft)
+       Score: 416.70 (1000 base + early bonus) (val=128.8, sla=56.4, eff=102.1, safe=125.0, early=+4.4)
+       Ops: deliv=69/187, recon=2/2, crashes=0, nfz=0, invalid=0
+
+[RESULT] All pre-submission checks PASSED.
+Running pre-submission self-check on: C:\Users\LEET\Downloads\decode-the-storm-main\decode-the-storm-main-ai-slop\new version\bot_aegis_v2.py
+[PASS] AST security & import check passed.
+[PASS] SkyFleetController loaded in sandbox successfully.
+
+Checking scenario: hard_06_edge_cases.json
+[PASS] Timing OK (init_cpu: 15.62 ms, total_cpu: 1656.25 ms, avg_wall: 6.976 ms, max_wall: 19.012 ms).
+[PASS] 100% deterministic across repeated runs.
+       Fleet: S:4 R:3 H:1 ($800/$800, draft)
+       Score: 458.21 (1000 base + early bonus) (val=156.2, sla=68.6, eff=101.6, safe=125.0, early=+6.8)
+       Ops: deliv=85/203, recon=2/2, crashes=0, nfz=0, invalid=0
+
+[RESULT] All pre-submission checks PASSED.
+Running pre-submission self-check on: C:\Users\LEET\Downloads\decode-the-storm-main\decode-the-storm-main-ai-slop\new version\bot_aegis_v2.py
+[PASS] AST security & import check passed.
+[PASS] SkyFleetController loaded in sandbox successfully.
+
+Checking scenario: hard_07_starved_grid.json
+[PASS] Timing OK (init_cpu: 15.62 ms, total_cpu: 656.25 ms, avg_wall: 2.749 ms, max_wall: 5.505 ms).
+[PASS] 100% deterministic across repeated runs.
+       Fleet: S:5 R:1 H:0 ($510/$520, draft)
+       Score: 420.13 (1000 base + early bonus) (val=130.2, sla=67.0, eff=91.4, safe=125.0, early=+6.5)
+       Ops: deliv=46/146, recon=1/1, crashes=0, nfz=0, invalid=0
+
+[RESULT] All pre-submission checks PASSED.
+Running pre-submission self-check on: C:\Users\LEET\Downloads\decode-the-storm-main\decode-the-storm-main-ai-slop\new version\bot_aegis_v2.py
+[PASS] AST security & import check passed.
+[PASS] SkyFleetController loaded in sandbox successfully.
+
+Checking scenario: hard_08_storm_wall.json
+[PASS] Timing OK (init_cpu: 0.00 ms, total_cpu: 1703.12 ms, avg_wall: 7.254 ms, max_wall: 17.327 ms).
+[PASS] 100% deterministic across repeated runs.
+       Fleet: S:4 R:4 H:0 ($760/$760, draft)
+       Score: 418.26 (1000 base + early bonus) (val=127.8, sla=64.4, eff=94.8, safe=125.0, early=+6.3)
+       Ops: deliv=62/177, recon=2/2, crashes=0, nfz=0, invalid=0
+
+[RESULT] All pre-submission checks PASSED.
+Running pre-submission self-check on: C:\Users\LEET\Downloads\decode-the-storm-main\decode-the-storm-main-ai-slop\new version\bot_aegis_v2.py
+[PASS] AST security & import check passed.
+[PASS] SkyFleetController loaded in sandbox successfully.
+
+Checking scenario: hard_09_airspace_maze.json
+[PASS] Timing OK (init_cpu: 15.62 ms, total_cpu: 1953.12 ms, avg_wall: 8.350 ms, max_wall: 28.897 ms).
+[PASS] 100% deterministic across repeated runs.
+       Fleet: S:5 R:2 H:1 ($770/$790, draft)
+       Score: 449.03 (1000 base + early bonus) (val=148.1, sla=74.8, eff=93.5, safe=125.0, early=+7.6)
+       Ops: deliv=58/179, recon=2/2, crashes=0, nfz=0, invalid=0
+
+[RESULT] All pre-submission checks PASSED.
+Running pre-submission self-check on: C:\Users\LEET\Downloads\decode-the-storm-main\decode-the-storm-main-ai-slop\new version\bot_aegis_v2.py
+[PASS] AST security & import check passed.
+[PASS] SkyFleetController loaded in sandbox successfully.
+
+Checking scenario: hard_10_order_flood.json
+[PASS] Timing OK (init_cpu: 15.62 ms, total_cpu: 1609.38 ms, avg_wall: 7.616 ms, max_wall: 32.535 ms).
+[PASS] 100% deterministic across repeated runs.
+       Fleet: S:3 R:4 H:0 ($680/$680, draft)
+       Score: 359.69 (1000 base + early bonus) (val=100.3, sla=48.4, eff=81.8, safe=125.0, early=+4.2)
+       Ops: deliv=56/226, recon=3/3, crashes=0, nfz=0, invalid=0
+
+[RESULT] All pre-submission checks PASSED.

@@ -1,0 +1,54 @@
+=== hard_05_perfect_storm.json exit=0
+[PASS] AST security & import check passed.
+[PASS] SkyFleetController loaded in sandbox successfully.
+[PASS] Timing OK (init_cpu: 15.62 ms, total_cpu: 1171.88 ms, avg_wall: 4.824 ms, max_wall: 10.588 ms).
+[PASS] 100% deterministic across repeated runs.
+       Fleet: S:4 R:3 H:1 ($800/$800, draft)
+       Score: 397.65 (1000 base + early bonus) (val=118.2, sla=51.1, eff=99.0, safe=125.0, early=+4.3)
+       Ops: deliv=67/187, recon=2/2, crashes=0, nfz=0, invalid=0
+[RESULT] All pre-submission checks PASSED.
+=== hard_06_edge_cases.json exit=0
+[PASS] AST security & import check passed.
+[PASS] SkyFleetController loaded in sandbox successfully.
+[PASS] Timing OK (init_cpu: 15.62 ms, total_cpu: 1406.25 ms, avg_wall: 5.705 ms, max_wall: 15.107 ms).
+[PASS] 100% deterministic across repeated runs.
+       Fleet: S:4 R:3 H:1 ($800/$800, draft)
+       Score: 430.40 (1000 base + early bonus) (val=141.5, sla=57.5, eff=100.9, safe=125.0, early=+5.5)
+       Ops: deliv=78/203, recon=2/2, crashes=0, nfz=0, invalid=0
+[RESULT] All pre-submission checks PASSED.
+=== hard_07_starved_grid.json exit=0
+[PASS] AST security & import check passed.
+[PASS] SkyFleetController loaded in sandbox successfully.
+[PASS] Timing OK (init_cpu: 15.62 ms, total_cpu: 609.38 ms, avg_wall: 2.494 ms, max_wall: 5.288 ms).
+[PASS] 100% deterministic across repeated runs.
+       Fleet: S:2 R:3 H:0 ($490/$520, draft)
+       Score: 429.73 (1000 base + early bonus) (val=133.4, sla=69.3, eff=95.6, safe=125.0, early=+6.4)
+       Ops: deliv=43/146, recon=1/1, crashes=0, nfz=0, invalid=0
+[RESULT] All pre-submission checks PASSED.
+=== hard_08_storm_wall.json exit=0
+[PASS] AST security & import check passed.
+[PASS] SkyFleetController loaded in sandbox successfully.
+[PASS] Timing OK (init_cpu: 0.00 ms, total_cpu: 1828.12 ms, avg_wall: 7.798 ms, max_wall: 31.710 ms).
+[PASS] 100% deterministic across repeated runs.
+       Fleet: S:4 R:4 H:0 ($760/$760, draft)
+       Score: 414.73 (1000 base + early bonus) (val=126.0, sla=64.1, eff=93.3, safe=125.0, early=+6.4)
+       Ops: deliv=64/177, recon=2/2, crashes=0, nfz=0, invalid=0
+[RESULT] All pre-submission checks PASSED.
+=== hard_09_airspace_maze.json exit=0
+[PASS] AST security & import check passed.
+[PASS] SkyFleetController loaded in sandbox successfully.
+[PASS] Timing OK (init_cpu: 15.62 ms, total_cpu: 1859.38 ms, avg_wall: 8.055 ms, max_wall: 43.377 ms).
+[PASS] 100% deterministic across repeated runs.
+       Fleet: S:4 R:4 H:0 ($760/$790, draft)
+       Score: 448.82 (1000 base + early bonus) (val=146.9, sla=73.6, eff=95.3, safe=125.0, early=+8.0)
+       Ops: deliv=60/179, recon=2/2, crashes=0, nfz=0, invalid=0
+[RESULT] All pre-submission checks PASSED.
+=== hard_10_order_flood.json exit=0
+[PASS] AST security & import check passed.
+[PASS] SkyFleetController loaded in sandbox successfully.
+[PASS] Timing OK (init_cpu: 0.00 ms, total_cpu: 1750.00 ms, avg_wall: 7.460 ms, max_wall: 28.437 ms).
+[PASS] 100% deterministic across repeated runs.
+       Fleet: S:3 R:4 H:0 ($680/$680, draft)
+       Score: 364.04 (1000 base + early bonus) (val=99.2, sla=46.1, eff=89.6, safe=125.0, early=+4.1)
+       Ops: deliv=60/226, recon=3/3, crashes=0, nfz=0, invalid=0
+[RESULT] All pre-submission checks PASSED.

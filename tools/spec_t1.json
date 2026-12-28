@@ -1,0 +1,16 @@
+[
+  {"name": "t1_base", "base": "my_bots/bot_aegis.py", "overrides": {}},
+  {"name": "t1_bm105", "base": "my_bots/bot_aegis.py", "overrides": {"BATT_MULT": 1.05}},
+  {"name": "t1_bm118", "base": "my_bots/bot_aegis.py", "overrides": {"BATT_MULT": 1.18}},
+  {"name": "t1_ba15", "base": "my_bots/bot_aegis.py", "overrides": {"BATT_ADD": 1.5}},
+  {"name": "t1_bg090", "base": "my_bots/bot_aegis.py", "overrides": {"BATCH_GAIN": 0.90}},
+  {"name": "t1_bg104", "base": "my_bots/bot_aegis.py", "overrides": {"BATCH_GAIN": 1.04}},
+  {"name": "t1_mb3", "base": "my_bots/bot_aegis.py", "overrides": {"MAX_BATCH": 3}},
+  {"name": "t1_mb7", "base": "my_bots/bot_aegis.py", "overrides": {"MAX_BATCH": 7}},
+  {"name": "t1_hy100", "base": "my_bots/bot_aegis.py", "overrides": {"HYSTERESIS": 1.00}},
+  {"name": "t1_hy125", "base": "my_bots/bot_aegis.py", "overrides": {"HYSTERESIS": 1.25}},
+  {"name": "t1_ek015", "base": "my_bots/bot_aegis.py", "overrides": {"EARLY_K": 0.15}},
+  {"name": "t1_pool8", "base": "my_bots/bot_aegis.py", "overrides": {"POOL_LIMIT": 8}},
+  {"name": "t1_rec03", "base": "my_bots/bot_aegis.py", "overrides": {"RECON_K": 0.30}},
+  {"name": "t1_drop12", "base": "my_bots/bot_aegis.py", "overrides": {"DROP_E": 1.2}}
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "name": "fl_base",
+    "base": "my_bots/bot_aegis.py",
+    "overrides": {}
+  },
+  {
+    "name": "fl_r120_w120",
+    "base": "my_bots/bot_aegis.py",
+    "overrides": {"FLEET_W_RUNNER": 1.2, "FLEET_W_HEAVY": 1.2}
+  },
+  {
+    "name": "fl_r120_w110",
+    "base": "my_bots/bot_aegis.py",
+    "overrides": {"FLEET_W_RUNNER": 1.2, "FLEET_W_HEAVY": 1.1}
+  },
+  {
+    "name": "fl_r135_w120",
+    "base": "my_bots/bot_aegis.py",
+    "overrides": {"FLEET_W_RUNNER": 1.35, "FLEET_W_HEAVY": 1.2}
+  },
+  {
+    "name": "fl_r110_w100",
+    "base": "my_bots/bot_aegis.py",
+    "overrides": {"FLEET_W_RUNNER": 1.1, "FLEET_W_HEAVY": 1.0}
+  }
+]

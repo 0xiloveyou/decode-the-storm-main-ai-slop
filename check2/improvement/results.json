@@ -1,0 +1,362 @@
+{
+  "current_improved.py": {
+    "runs": [
+      {
+        "map": "check2_budget_cut",
+        "score": 619.36,
+        "crashes": 0,
+        "nfz": 0,
+        "invalid": 0,
+        "delivered": 84,
+        "total": 145,
+        "cpu_ms": 187.5
+      },
+      {
+        "map": "check2_extra_nfz",
+        "score": 565.33,
+        "crashes": 0,
+        "nfz": 0,
+        "invalid": 0,
+        "delivered": 75,
+        "total": 145,
+        "cpu_ms": 375.0
+      },
+      {
+        "map": "check2_extra_storm",
+        "score": 671.68,
+        "crashes": 0,
+        "nfz": 0,
+        "invalid": 0,
+        "delivered": 110,
+        "total": 160,
+        "cpu_ms": 281.25
+      },
+      {
+        "map": "check2_heavier_orders",
+        "score": 633.23,
+        "crashes": 0,
+        "nfz": 0,
+        "invalid": 0,
+        "delivered": 98,
+        "total": 160,
+        "cpu_ms": 250.0
+      },
+      {
+        "map": "check2_one_pad",
+        "score": 629.91,
+        "crashes": 0,
+        "nfz": 0,
+        "invalid": 0,
+        "delivered": 102,
+        "total": 155,
+        "cpu_ms": 375.0
+      }
+    ],
+    "average": 623.9,
+    "worst": 565.33,
+    "aggregate": 606.33,
+    "crashes": 0,
+    "nfz": 0,
+    "invalid": 0
+  },
+  "tune_battery_margin.py": {
+    "runs": [
+      {
+        "map": "check2_budget_cut",
+        "score": 603.68,
+        "crashes": 0,
+        "nfz": 0,
+        "invalid": 0,
+        "delivered": 81,
+        "total": 145,
+        "cpu_ms": 156.25
+      },
+      {
+        "map": "check2_extra_nfz",
+        "score": 565.6,
+        "crashes": 0,
+        "nfz": 0,
+        "invalid": 0,
+        "delivered": 72,
+        "total": 145,
+        "cpu_ms": 484.38
+      },
+      {
+        "map": "check2_extra_storm",
+        "score": 669.87,
+        "crashes": 0,
+        "nfz": 0,
+        "invalid": 0,
+        "delivered": 111,
+        "total": 160,
+        "cpu_ms": 250.0
+      },
+      {
+        "map": "check2_heavier_orders",
+        "score": 630.5,
+        "crashes": 0,
+        "nfz": 0,
+        "invalid": 0,
+        "delivered": 104,
+        "total": 160,
+        "cpu_ms": 218.75
+      },
+      {
+        "map": "check2_one_pad",
+        "score": 623.16,
+        "crashes": 0,
+        "nfz": 0,
+        "invalid": 0,
+        "delivered": 103,
+        "total": 155,
+        "cpu_ms": 375.0
+      }
+    ],
+    "average": 618.56,
+    "worst": 565.6,
+    "aggregate": 602.67,
+    "crashes": 0,
+    "nfz": 0,
+    "invalid": 0
+  },
+  "tune_heavy_mix.py": {
+    "runs": [
+      {
+        "map": "check2_budget_cut",
+        "score": 606.8,
+        "crashes": 0,
+        "nfz": 0,
+        "invalid": 0,
+        "delivered": 79,
+        "total": 145,
+        "cpu_ms": 171.88
+      },
+      {
+        "map": "check2_extra_nfz",
+        "score": 567.65,
+        "crashes": 0,
+        "nfz": 0,
+        "invalid": 0,
+        "delivered": 73,
+        "total": 145,
+        "cpu_ms": 484.38
+      },
+      {
+        "map": "check2_extra_storm",
+        "score": 611.06,
+        "crashes": 0,
+        "nfz": 0,
+        "invalid": 0,
+        "delivered": 107,
+        "total": 160,
+        "cpu_ms": 328.12
+      },
+      {
+        "map": "check2_heavier_orders",
+        "score": 579.63,
+        "crashes": 0,
+        "nfz": 0,
+        "invalid": 0,
+        "delivered": 98,
+        "total": 160,
+        "cpu_ms": 265.62
+      },
+      {
+        "map": "check2_one_pad",
+        "score": 582.48,
+        "crashes": 0,
+        "nfz": 0,
+        "invalid": 0,
+        "delivered": 86,
+        "total": 155,
+        "cpu_ms": 359.38
+      }
+    ],
+    "average": 589.52,
+    "worst": 567.65,
+    "aggregate": 582.96,
+    "crashes": 0,
+    "nfz": 0,
+    "invalid": 0
+  },
+  "tune_late_discount.py": {
+    "runs": [
+      {
+        "map": "check2_budget_cut",
+        "score": 588.2,
+        "crashes": 0,
+        "nfz": 0,
+        "invalid": 0,
+        "delivered": 79,
+        "total": 145,
+        "cpu_ms": 156.25
+      },
+      {
+        "map": "check2_extra_nfz",
+        "score": 574.45,
+        "crashes": 0,
+        "nfz": 0,
+        "invalid": 0,
+        "delivered": 74,
+        "total": 145,
+        "cpu_ms": 390.62
+      },
+      {
+        "map": "check2_extra_storm",
+        "score": 671.0,
+        "crashes": 0,
+        "nfz": 0,
+        "invalid": 0,
+        "delivered": 109,
+        "total": 160,
+        "cpu_ms": 296.88
+      },
+      {
+        "map": "check2_heavier_orders",
+        "score": 645.38,
+        "crashes": 0,
+        "nfz": 0,
+        "invalid": 0,
+        "delivered": 102,
+        "total": 160,
+        "cpu_ms": 156.25
+      },
+      {
+        "map": "check2_one_pad",
+        "score": 607.07,
+        "crashes": 0,
+        "nfz": 0,
+        "invalid": 0,
+        "delivered": 100,
+        "total": 155,
+        "cpu_ms": 375.0
+      }
+    ],
+    "average": 617.22,
+    "worst": 574.45,
+    "aggregate": 604.39,
+    "crashes": 0,
+    "nfz": 0,
+    "invalid": 0
+  },
+  "tune_priority_high.py": {
+    "runs": [
+      {
+        "map": "check2_budget_cut",
+        "score": 590.59,
+        "crashes": 0,
+        "nfz": 0,
+        "invalid": 0,
+        "delivered": 80,
+        "total": 145,
+        "cpu_ms": 156.25
+      },
+      {
+        "map": "check2_extra_nfz",
+        "score": 574.16,
+        "crashes": 0,
+        "nfz": 0,
+        "invalid": 0,
+        "delivered": 74,
+        "total": 145,
+        "cpu_ms": 375.0
+      },
+      {
+        "map": "check2_extra_storm",
+        "score": 673.2,
+        "crashes": 0,
+        "nfz": 0,
+        "invalid": 0,
+        "delivered": 111,
+        "total": 160,
+        "cpu_ms": 328.12
+      },
+      {
+        "map": "check2_heavier_orders",
+        "score": 633.64,
+        "crashes": 0,
+        "nfz": 0,
+        "invalid": 0,
+        "delivered": 98,
+        "total": 160,
+        "cpu_ms": 390.62
+      },
+      {
+        "map": "check2_one_pad",
+        "score": 638.8,
+        "crashes": 0,
+        "nfz": 0,
+        "invalid": 0,
+        "delivered": 102,
+        "total": 155,
+        "cpu_ms": 562.5
+      }
+    ],
+    "average": 622.08,
+    "worst": 574.16,
+    "aggregate": 607.7,
+    "crashes": 0,
+    "nfz": 0,
+    "invalid": 0
+  },
+  "tune_priority_low.py": {
+    "runs": [
+      {
+        "map": "check2_budget_cut",
+        "score": 616.44,
+        "crashes": 0,
+        "nfz": 0,
+        "invalid": 0,
+        "delivered": 84,
+        "total": 145,
+        "cpu_ms": 265.62
+      },
+      {
+        "map": "check2_extra_nfz",
+        "score": 564.19,
+        "crashes": 0,
+        "nfz": 0,
+        "invalid": 0,
+        "delivered": 70,
+        "total": 145,
+        "cpu_ms": 687.5
+      },
+      {
+        "map": "check2_extra_storm",
+        "score": 654.5,
+        "crashes": 0,
+        "nfz": 0,
+        "invalid": 0,
+        "delivered": 109,
+        "total": 160,
+        "cpu_ms": 500.0
+      },
+      {
+        "map": "check2_heavier_orders",
+        "score": 645.23,
+        "crashes": 0,
+        "nfz": 0,
+        "invalid": 0,
+        "delivered": 99,
+        "total": 160,
+        "cpu_ms": 406.25
+      },
+      {
+        "map": "check2_one_pad",
+        "score": 635.67,
+        "crashes": 0,
+        "nfz": 0,
+        "invalid": 0,
+        "delivered": 102,
+        "total": 155,
+        "cpu_ms": 531.25
+      }
+    ],
+    "average": 623.21,
+    "worst": 564.19,
+    "aggregate": 605.5,
+    "crashes": 0,
+    "nfz": 0,
+    "invalid": 0
+  }
+}
