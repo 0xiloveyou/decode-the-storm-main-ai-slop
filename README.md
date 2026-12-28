@@ -1,4 +1,61 @@
-# Decode the Storm — Participant Guide
+# Decode the Storm — Team Ai Slop (`DD-2026-319F946A`)
+
+Submission controller: **[`DD-2026-319F946A.py`](DD-2026-319F946A.py)** — one self-contained UTF-8 Python file defining `class SkyFleetController` (imports: `__future__`, `math`, `skyfleet.helpers` only). It is a copy of `my_bots/bot_aegis_v3.py`.
+
+## Verified results (local engine 2.1.0)
+
+| Measure | Score |
+|---|---:|
+| Public Final — `scenarios/` (4 maps) | **628.99** |
+| Custom Final — `custom_map/` (6 hard maps) | **407.10** |
+| Official 10-map aggregate (`0.70 × Avg + 0.30 × Min`) | **468.60** |
+| Stress Final — `stress/` (5 generated maps, reference only) | 607.19 |
+| Safety on all 15 maps | **0 crashes / 0 NFZ / 0 invalid** |
+
+- Public per-map: `pub_01` 681.03 · `pub_02` 641.81 · `pub_03` 662.05 · `pub_04` 592.92
+- Custom per-map: `hard_05` 414.54 · `hard_06` 465.98 · `hard_07` 433.22 · `hard_08` 419.00 · `hard_09` 450.12 · `hard_10` 365.83
+- Pre-submission checks: `py run.py --bot DD-2026-319F946A.py --check --all` → PASS (AST security, sandbox load, timing, 100% deterministic); `--scenario <map> --check` → PASS on all 6 custom maps.
+
+## Verify
+
+```bash
+py run.py --bot DD-2026-319F946A.py --check --all
+py run.py --bot DD-2026-319F946A.py --all
+py run.py --bot DD-2026-319F946A.py --scenario custom_map/hard_09_airspace_maze.json --check
+```
+
+## What the controller does
+
+- **Physics-aware routing:** exact one-step wind-compensated flight prediction, with tangent-waypoint routing around storms and no-fly zones and rollouts over whole legs to predict time and battery.
+- **Safety first:** hard legality checks so a drone never enters an NFZ (active or activating next tick) unless it is safely docked at a hub; every departure is backed by a simulated drop-and-return battery budget with a reserve.
+- **Recovery and relay:** energy shortfalls divert to the best powered refuge hub (weighing both the immediate landing and the onward leg to the objective); cargo can hop hub-to-hub while carried.
+- **Dispatch:** value-per-tick order and drone assignment with persistent jobs, batching of orders sharing a hub, recon sweeps with sticky zone assignment, and a budget-enumerating, diminishing-returns fleet drafter.
+- Fully deterministic: no randomness, no clock, no I/O.
+
+## Repository layout
+
+| Path | Contents |
+|---|---|
+| `DD-2026-319F946A.py` | Submission controller (copy of `my_bots/bot_aegis_v3.py`) |
+| `my_bots/` | Original controllers: `bot_aegis.py` (v1), `bot_aegis_v3.py` (submission, v1 + two validated refinements), `bot_lancer.py`, `bot_bulwark.py` |
+| `custom_bot/` | Earlier user bots (`improved bot.py`, `bot_v2.py`, `bot_v3.py`, `core.py`, `improved4.py`, `improved5.py`) |
+| `custom_map/` | Six hard custom maps used for local judging |
+| `scenarios/`, `stress/` | Organizers' 4 public scenarios; 5 generated stress maps |
+| `new version/` | User-supplied v2 proposal (`bot_aegis_v2.py`) and its A/B helper |
+| `check1/` | Rejudge leaderboard (`index.html`, 21 bots, official ranking), raw JSON results, `--check` logs |
+| `check2/` | The other agent's leaderboard and comparison pages (kept as received) |
+| `tools/` | `evaluate_bots.py` (batch evaluator), `build_leaderboard.py` (regenerates `check1/index.html`), tuning/debug helpers; scratch outputs in `tools/_tune/` |
+| `skyfleet/`, `run.py`, `bot.py`, `viewer/`, `docs/`, `guide.md` | Organizers' engine, runner, starter bot, viewer and docs (not modified) |
+
+## How the leaderboard was produced
+
+`tools/evaluate_bots.py` runs each bot through `run.py`'s loader and `_run_single_scenario` on the 4 public scenarios + 6 custom maps (+ 5 stress maps for reference). Per-set aggregate: `Final = 0.70 × Avg + 0.30 × Min` (`aggregate_round_scores` in `skyfleet/scoring.py`). `check1/index.html` ranks 21 bots (6 `custom_bot/`, 4 `my_bots/`, 1 `new version/`, 10 `check2/`) by Custom Final; my bots + the new version hold the top 5 custom-map places, and the best check2 bot is 6th with 1 crash and 7 NFZ hits.
+
+---
+
+# Original participant guide (organizers' README, unchanged)
+
+## Decode the Storm — Participant Guide
 
 **Decode December Final Round** · Engine `2.1.0` · 5 hours · 40 teams · AI & coding agents allowed · Top-3 podium selection
 
